@@ -1,0 +1,28 @@
+{
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "capture": {
+    "freezeAnimations": true,
+    "waitFonts": true,
+    "waitImages": true
+  },
+  "mapping": {
+    "autoMinScore": 5.2,
+    "autoCssMinScore": 8.0
+  },
+  "repair": {
+    "structureFirst": true,
+    "scopeRequired": true,
+    "visualRecheckRequired": true
+  }
+}

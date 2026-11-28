@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://visual-clone-suite.local/schema/section-contract-v10.json",
+  "title": "Visual Clone Section Contract V10",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "source",
+    "viewport",
+    "root",
+    "domains",
+    "confidence"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "10.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "type",
+        "locator"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "live",
+            "figma",
+            "screenshot"
+          ]
+        },
+        "locator": {
+          "type": "string"
+        },
+        "capturedAt": {
+          "type": "string"
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "viewport": {
+      "type": "object",
+      "required": [
+        "width",
+        "height",
+        "deviceScaleFactor"
+      ],
+      "properties": {
+        "width": {
+          "type": "number"
+        },
+        "height": {
+          "type": "number"
+        },
+        "deviceScaleFactor": {
+          "type": "number"
+        }
+      }
+    },
+    "environment": {
+      "type": "object"
+    },
+    "state": {
+      "type": "object"
+    },
+    "root": {
+      "type": "object",
+      "required": [
+        "width",
+        "height"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "width": {
+          "type": "number"
+        },
+        "height": {
+          "type": "number"
+        }
+      }
+    },
+    "domains": {
+      "type": "object",
+      "required": [
+        "semantics",
+        "typography",
+        "assets",
+        "topology"
+      ],
+      "properties": {
+        "semantics": {
+          "type": "object"
+        },
+        "typography": {
+          "type": "object"
+        },
+        "assets": {
+          "type": "object"
+        },
+        "topology": {
+          "type": "object"
+        },
+        "cssEvidence": {
+          "type": "object"
+        },
+        "repeatedItems": {
+          "type": "object"
+        },
+        "interaction": {
+          "type": "object"
+        },
+        "responsive": {
+          "type": "object"
+        },
+        "volatileRegions": {
+          "type": "array"
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "confidence": {
+      "type": "object"
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

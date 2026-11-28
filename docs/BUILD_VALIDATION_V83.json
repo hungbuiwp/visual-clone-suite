@@ -1,0 +1,21 @@
+{
+  "version": "8.3.0",
+  "status": "PASS",
+  "rules": {
+    "clone-workflow.md": true,
+    "css-evidence-live-clone.md": true,
+    "flatsome-native-first.md": true,
+    "qa-autofix.md": true
+  },
+  "skills": {
+    "clone-orchestrator": true,
+    "flatsome-ux-builder": true,
+    "qa-case-updater": true,
+    "visual-qa-autofix": true
+  },
+  "pythonSyntaxAllPass": true,
+  "nodeSyntax": {
+    "extract_css_evidence_v83.mjs": true
+  },
+  "errors": []
+}

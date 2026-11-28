@@ -1,0 +1,738 @@
+{
+  "status": "FAIL",
+  "global": {
+    "ssim": 0.7883930466747592,
+    "pixel_mismatch": 0.09787687654960085,
+    "foreground_mismatch": 0.5142202778746969,
+    "edge_mismatch": 0.3286837556902554,
+    "edge_chamfer_px": 3.8237346410751343
+  },
+  "projection": {
+    "row_mae": 0.08044812413154238,
+    "col_mae": 0.024584162057597475
+  },
+  "pyramid_ssim": {
+    "1.0": 0.7883930466747592,
+    "0.5": 0.7526038474535691,
+    "0.25": 0.7240821557186331
+  },
+  "dense_windows": {
+    "16": {
+      "window": 16,
+      "max_diff_pixels": 256,
+      "density": 1.0,
+      "box": [
+        164,
+        173,
+        16,
+        16
+      ]
+    },
+    "32": {
+      "window": 32,
+      "max_diff_pixels": 1014,
+      "density": 0.990234375,
+      "box": [
+        111,
+        424,
+        32,
+        32
+      ]
+    },
+    "64": {
+      "window": 64,
+      "max_diff_pixels": 3549,
+      "density": 0.866455078125,
+      "box": [
+        96,
+        394,
+        64,
+        64
+      ]
+    }
+  },
+  "local": {
+    "2": [
+      {
+        "row": 1,
+        "col": 1,
+        "ssim": 0.7612803706684957,
+        "foreground_occupancy": 0.21439664332615863,
+        "x": 508,
+        "y": 289,
+        "width": 508,
+        "height": 289
+      },
+      {
+        "row": 0,
+        "col": 0,
+        "ssim": 0.7629824361582042,
+        "foreground_occupancy": 0.213735934392284,
+        "x": 0,
+        "y": 0,
+        "width": 508,
+        "height": 289
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "ssim": 0.7749729459806389,
+        "foreground_occupancy": 0.20497643244421437,
+        "x": 0,
+        "y": 289,
+        "width": 508,
+        "height": 289
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "ssim": 0.8604624520005574,
+        "foreground_occupancy": 0.1282524589270632,
+        "x": 508,
+        "y": 0,
+        "width": 508,
+        "height": 289
+      }
+    ],
+    "4": [
+      {
+        "row": 2,
+        "col": 0,
+        "ssim": 0.5501189582902485,
+        "foreground_occupancy": 0.4480586478414336,
+        "x": 0,
+        "y": 289,
+        "width": 254,
+        "height": 145
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "ssim": 0.6038793368232801,
+        "foreground_occupancy": 0.3827314689112137,
+        "x": 762,
+        "y": 289,
+        "width": 254,
+        "height": 145
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "ssim": 0.6626303678812588,
+        "foreground_occupancy": 0.31669834374151506,
+        "x": 0,
+        "y": 144,
+        "width": 254,
+        "height": 145
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "ssim": 0.6656970515919876,
+        "foreground_occupancy": 0.3203909856095574,
+        "x": 508,
+        "y": 289,
+        "width": 254,
+        "height": 145
+      },
+      {
+        "row": 0,
+        "col": 0,
+        "ssim": 0.6970975479656137,
+        "foreground_occupancy": 0.2822069116360455,
+        "x": 0,
+        "y": 0,
+        "width": 254,
+        "height": 144
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "ssim": 0.7590097881905664,
+        "foreground_occupancy": 0.21702416508281291,
+        "x": 254,
+        "y": 289,
+        "width": 254,
+        "height": 145
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "ssim": 0.7658758585439382,
+        "foreground_occupancy": 0.21227260385555255,
+        "x": 762,
+        "y": 144,
+        "width": 254,
+        "height": 145
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "ssim": 0.7981625981918287,
+        "foreground_occupancy": 0.16578875916372524,
+        "x": 508,
+        "y": 144,
+        "width": 254,
+        "height": 145
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "ssim": 0.843005030920772,
+        "foreground_occupancy": 0.1475284339457568,
+        "x": 254,
+        "y": 0,
+        "width": 254,
+        "height": 144
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "ssim": 0.8430125383712923,
+        "foreground_occupancy": 0.10852565843062721,
+        "x": 254,
+        "y": 144,
+        "width": 254,
+        "height": 145
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "ssim": 0.8617715186753244,
+        "foreground_occupancy": 0.1347331583552056,
+        "x": 0,
+        "y": 434,
+        "width": 254,
+        "height": 144
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "ssim": 0.8946508068477592,
+        "foreground_occupancy": 0.08981299212598425,
+        "x": 508,
+        "y": 434,
+        "width": 254,
+        "height": 144
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "ssim": 0.9318376371484575,
+        "foreground_occupancy": 0.07956036745406825,
+        "x": 762,
+        "y": 0,
+        "width": 254,
+        "height": 144
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "ssim": 0.9347585584669417,
+        "foreground_occupancy": 0.06274606299212598,
+        "x": 762,
+        "y": 434,
+        "width": 254,
+        "height": 144
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "ssim": 0.954611348124515,
+        "foreground_occupancy": 0.054543963254593174,
+        "x": 508,
+        "y": 0,
+        "width": 254,
+        "height": 144
+      }
+    ],
+    "8": [
+      {
+        "row": 4,
+        "col": 1,
+        "ssim": 0.2078733497513756,
+        "foreground_occupancy": 0.7729658792650919,
+        "x": 127,
+        "y": 289,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "ssim": 0.3777443061272352,
+        "foreground_occupancy": 0.5613202459281631,
+        "x": 762,
+        "y": 361,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "ssim": 0.38524763241512205,
+        "foreground_occupancy": 0.5881781900550103,
+        "x": 127,
+        "y": 144,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "ssim": 0.3953443255673872,
+        "foreground_occupancy": 0.5767716535433071,
+        "x": 635,
+        "y": 289,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "ssim": 0.4538293526048856,
+        "foreground_occupancy": 0.47621615791176786,
+        "x": 635,
+        "y": 361,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "ssim": 0.4643244754555477,
+        "foreground_occupancy": 0.5282152230971129,
+        "x": 762,
+        "y": 289,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "ssim": 0.47373818984591554,
+        "foreground_occupancy": 0.4816093193830223,
+        "x": 127,
+        "y": 361,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "ssim": 0.495367925248577,
+        "foreground_occupancy": 0.447308812425844,
+        "x": 762,
+        "y": 144,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "ssim": 0.496954083499801,
+        "foreground_occupancy": 0.45388846942077443,
+        "x": 635,
+        "y": 144,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "ssim": 0.5046790827582915,
+        "foreground_occupancy": 0.40638670166229224,
+        "x": 127,
+        "y": 72,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "ssim": 0.5174508693898133,
+        "foreground_occupancy": 0.38309273840769903,
+        "x": 254,
+        "y": 72,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "ssim": 0.5734000864858108,
+        "foreground_occupancy": 0.36887576552930884,
+        "x": 127,
+        "y": 434,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "ssim": 0.6393583747213533,
+        "foreground_occupancy": 0.3139763779527559,
+        "x": 635,
+        "y": 434,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "ssim": 0.6830281403593691,
+        "foreground_occupancy": 0.3005249343832021,
+        "x": 127,
+        "y": 0,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "ssim": 0.6851419613502189,
+        "foreground_occupancy": 0.30282152230971127,
+        "x": 127,
+        "y": 217,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "ssim": 0.7014584136430159,
+        "foreground_occupancy": 0.24323158235357567,
+        "x": 381,
+        "y": 144,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "ssim": 0.7023596734077305,
+        "foreground_occupancy": 0.31638232720909887,
+        "x": 0,
+        "y": 289,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "ssim": 0.7092403414525928,
+        "foreground_occupancy": 0.26476377952755903,
+        "x": 381,
+        "y": 289,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "ssim": 0.7156652922056105,
+        "foreground_occupancy": 0.2596267932261892,
+        "x": 381,
+        "y": 361,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "ssim": 0.7469741271288594,
+        "foreground_occupancy": 0.2547729479020602,
+        "x": 0,
+        "y": 144,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "ssim": 0.7475860193830781,
+        "foreground_occupancy": 0.21756013375040448,
+        "x": 508,
+        "y": 361,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "ssim": 0.7535327585758538,
+        "foreground_occupancy": 0.22662064502211196,
+        "x": 889,
+        "y": 361,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "ssim": 0.7669754120531395,
+        "foreground_occupancy": 0.22392406428648473,
+        "x": 0,
+        "y": 361,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "ssim": 0.7746460284550915,
+        "foreground_occupancy": 0.2144575678040245,
+        "x": 889,
+        "y": 289,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "ssim": 0.7833773645994089,
+        "foreground_occupancy": 0.17603279042174522,
+        "x": 254,
+        "y": 361,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "ssim": 0.7877140538514943,
+        "foreground_occupancy": 0.19367891513560806,
+        "x": 635,
+        "y": 217,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "ssim": 0.7897370111858004,
+        "foreground_occupancy": 0.1605004853845324,
+        "x": 254,
+        "y": 144,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "ssim": 0.7946217428142672,
+        "foreground_occupancy": 0.19597550306211722,
+        "x": 0,
+        "y": 72,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 0,
+        "col": 0,
+        "ssim": 0.7986497722201208,
+        "foreground_occupancy": 0.22594050743657043,
+        "x": 0,
+        "y": 0,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "ssim": 0.7997264745365724,
+        "foreground_occupancy": 0.17301261999784273,
+        "x": 889,
+        "y": 144,
+        "width": 127,
+        "height": 73
+      },
+      {
+        "row": 6,
+        "col": 6,
+        "ssim": 0.8074199649838221,
+        "foreground_occupancy": 0.17344706911636046,
+        "x": 762,
+        "y": 434,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "ssim": 0.8083803451587287,
+        "foreground_occupancy": 0.1676509186351706,
+        "x": 254,
+        "y": 289,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "ssim": 0.817223641611646,
+        "foreground_occupancy": 0.1557305336832896,
+        "x": 762,
+        "y": 217,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "ssim": 0.8634190702394025,
+        "foreground_occupancy": 0.14643482064741908,
+        "x": 0,
+        "y": 434,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 0,
+        "col": 6,
+        "ssim": 0.8719195752129157,
+        "foreground_occupancy": 0.14577865266841644,
+        "x": 762,
+        "y": 0,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 0,
+        "col": 7,
+        "ssim": 0.8871523149134498,
+        "foreground_occupancy": 0.1527777777777778,
+        "x": 889,
+        "y": 0,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "ssim": 0.8976006949244182,
+        "foreground_occupancy": 0.11811023622047244,
+        "x": 0,
+        "y": 217,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 6,
+        "col": 4,
+        "ssim": 0.9131244391865287,
+        "foreground_occupancy": 0.045275590551181105,
+        "x": 508,
+        "y": 434,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "ssim": 0.9174377862328001,
+        "foreground_occupancy": 0.03827646544181977,
+        "x": 381,
+        "y": 434,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "ssim": 0.9176515056942952,
+        "foreground_occupancy": 0.03499562554680665,
+        "x": 254,
+        "y": 434,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "ssim": 0.9216330460288594,
+        "foreground_occupancy": 0.07031933508311461,
+        "x": 889,
+        "y": 217,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "ssim": 0.9258990037135897,
+        "foreground_occupancy": 0.09689413823272092,
+        "x": 381,
+        "y": 0,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 0,
+        "col": 4,
+        "ssim": 0.9322575769627082,
+        "foreground_occupancy": 0.09667541557305337,
+        "x": 508,
+        "y": 0,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "ssim": 0.9324766652094727,
+        "foreground_occupancy": 0.09623797025371829,
+        "x": 254,
+        "y": 0,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 0,
+        "col": 5,
+        "ssim": 0.9353998267115401,
+        "foreground_occupancy": 0.09372265966754156,
+        "x": 635,
+        "y": 0,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "ssim": 0.9498594126781302,
+        "foreground_occupancy": 0.04319772528433946,
+        "x": 889,
+        "y": 434,
+        "width": 127,
+        "height": 72
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "ssim": 0.9705196316224642,
+        "foreground_occupancy": 0.03433945756780402,
+        "x": 889,
+        "y": 506,
+        "width": 127,
+        "height": 72
+      }
+    ]
+  },
+  "failed_gates": [
+    "dense_window_16",
+    "dense_window_32",
+    "dense_window_64",
+    "edge_mismatch",
+    "foreground_mismatch",
+    "global_ssim",
+    "local_2x2",
+    "local_4x4",
+    "local_8x8",
+    "pixel_mismatch",
+    "pyramid_0.25",
+    "pyramid_0.5",
+    "pyramid_1.0",
+    "row_projection"
+  ]
+}

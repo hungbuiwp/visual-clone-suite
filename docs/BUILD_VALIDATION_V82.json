@@ -1,0 +1,30 @@
+{
+  "version": "8.2.0",
+  "python_syntax": "PASS",
+  "node_syntax": "PASS",
+  "legacy_known_good_bad": {
+    "known_good": "PASS",
+    "known_bad": "FAIL",
+    "pass": true
+  },
+  "micro_component_selftest": {
+    "known_good": "PASS",
+    "known_bad": "FAIL",
+    "pass": true
+  },
+  "real_known_bad_corpus": {
+    "cases": 18,
+    "all_known_bad_failed": true
+  },
+  "flatsome_metadata": {
+    "version": "3.20.9",
+    "builder_elements": 86,
+    "runtime_shortcodes": 106,
+    "page_templates": 18,
+    "official_hooks": {
+      "actions": 67,
+      "filters": 67
+    }
+  },
+  "overall_pass": true
+}

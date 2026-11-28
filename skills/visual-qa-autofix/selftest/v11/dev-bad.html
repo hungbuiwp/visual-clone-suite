@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEV — Flatsome-like markup with KNOWN defects</title>
+<!--
+  Seeded defects (selftest expects every one to be detected):
+   D1 section padding-top 60px (REF 80px)            -> geometry
+   D2 h2 colour #444 (REF #333)                      -> typography colour
+   D3 h3 font-weight 700 (REF 600)                   -> typography weight
+   D4 triangle icon missing in card 3                -> structure MISSING
+   D5 button radius 0 (REF 6px)                      -> paint radius
+   D6 p font-size 15px (REF 16px)                    -> typography size
+   D7 section background #ffffff (REF #f5f5f5)       -> paint background
+   D8 image object-fit fill (REF cover)              -> paint object-fit
+   D9 text "3 giờ" (REF "2 giờ")                     -> structure TEXT CONTENT
+   D10 card padding 23px (REF 24px) = 1px            -> must NOT be reported (inside +/-2px)
+-->
+<style>
+  *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff}
+  #header{position:sticky;top:0;height:50px;background:#222;color:#fff;z-index:9;padding:15px}
+  .spacer{height:70px}
+  .section{position:relative;padding:60px 0 70px}
+  #section_1834329381{background-color:#ffffff}
+  .row{max-width:1200px;margin:0 auto;display:flex;flex-flow:row wrap;width:100%}
+  .col{position:relative;margin:0;padding:0 15px;flex:0 0 25%;max-width:25%}
+  .col.small-12{flex-basis:100%;max-width:100%}
+  .col-inner{position:relative;height:100%}
+  .col-inner.box{background:#fff;border-radius:8px;padding:23px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+  h2.title{font-size:36px;line-height:1.2;font-weight:700;color:#444;text-align:center;margin:0 0 40px}
+  .icon-box-img .icon svg{display:block;width:48px;height:48px;margin:0 0 16px}
+  .icon-box-text h3{font-size:20px;line-height:1.3;font-weight:700;color:#222;margin:0 0 10px}
+  .text p{font-size:15px;line-height:1.6;color:#666;margin:0 0 18px}
+  .img{margin:0 0 16px}.img-inner img{display:block;width:100%;height:120px;object-fit:fill;border-radius:4px}
+  .button{display:inline-block;padding:10px 20px;background:#e63;color:#fff;border-radius:0;text-decoration:none;font-size:14px;font-weight:700}
+  @media (max-width:549px){
+    .col{flex-basis:100%;max-width:100%}
+    .col.feat + .col.feat{margin-top:30px}
+    h2.title{font-size:28px}
+  }
+  .after{height:400px}
+</style></head>
+<body>
+<header id="header">Sticky header</header>
+<div class="spacer"></div>
+<section class="section clone-features" id="section_1834329381"><div class="section-content relative">
+  <div class="row" id="row-1288"><div class="col small-12"><div class="col-inner">
+    <h2 class="title">Vì sao chọn chúng tôi</h2>
+  </div></div></div>
+  <div class="row" id="row-9911">
+    <div class="col feat"><div class="col-inner box">
+      <div class="icon-box-img"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#e63"/></svg></div></div>
+      <div class="icon-box-text"><h3>Giá tốt</h3><div class="text"><p>Cam kết giá tốt nhất thị trường cho mọi khách hàng.</p></div>
+      <a class="button primary" href="/gia"><span>Xem thêm</span></a></div></div></div>
+    <div class="col feat"><div class="col-inner box">
+      <div class="icon-box-img"><div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" fill="#e63"/></svg></div></div>
+      <div class="icon-box-text"><h3>Nhanh chóng</h3><div class="text"><p>Giao hàng trong 3 giờ tại nội thành.</p></div>
+      <a class="button primary" href="/giao"><span>Xem thêm</span></a></div></div></div>
+    <div class="col feat"><div class="col-inner box">
+      <div class="icon-box-text"><h3>Uy tín</h3><div class="img"><div class="img-inner"><img src="photo-a.png" alt="Kho hàng"></div></div>
+      <a class="button primary" href="/uy-tin"><span>Xem thêm</span></a></div></div></div>
+    <div class="col feat"><div class="col-inner box">
+      <div class="icon-box-img"><div class="icon"><svg viewBox="0 0 24 24"><path d="M2 12 H22 M12 2 V22" stroke="#e63" stroke-width="4"/></svg></div></div>
+      <div class="icon-box-text"><h3>Hỗ trợ 24/7</h3><div class="text"><p>Đội ngũ chăm sóc khách hàng luôn sẵn sàng.</p></div>
+      <a class="button primary" href="/ho-tro"><span>Xem thêm</span></a></div></div></div>
+  </div>
+</div></section>
+<div class="after"></div>
+</body></html>

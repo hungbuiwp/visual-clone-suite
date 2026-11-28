@@ -1,0 +1,13 @@
+{
+  "plugin_version": "8.1.0",
+  "theme_source_version": "3.20.9",
+  "builder_elements_indexed": 86,
+  "runtime_shortcodes_indexed": 106,
+  "page_templates_indexed": 18,
+  "header_parts_indexed": 29,
+  "extractor_runtime_test": "PASS",
+  "extractor_compile": "PASS",
+  "qa_selftest_log_tail": "{\n  \"known_good\": \"PASS\",\n  \"known_bad\": \"FAIL\",\n  \"pass\": true\n}\n",
+  "theme_php_files_embedded": 0,
+  "status": "PASS"
+}

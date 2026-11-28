@@ -1,0 +1,1 @@
+[section class="demo"][row][col span="6"][ux_image_box img="123"]Hello[/ux_image_box][/col][/row][/section]

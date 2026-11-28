@@ -1,0 +1,30 @@
+{
+  "mode": "reference-vs-dev",
+  "pixel_threshold": 0.1,
+  "foreground_color_distance": 20,
+  "dense_windows": [
+    16,
+    32,
+    64
+  ],
+  "thresholds": {
+    "global_ssim_min": 0.95,
+    "pixel_mismatch_max": 0.035,
+    "foreground_mismatch_max": 0.1,
+    "edge_mismatch_max": 0.05,
+    "edge_chamfer_hard_fail_px": 5.0,
+    "projection_row_mae_max": 0.06,
+    "projection_col_mae_max": 0.06,
+    "dense_window_density_max": 0.18,
+    "pyramid_ssim_min": {
+      "1.0": 0.95,
+      "0.5": 0.95,
+      "0.25": 0.95
+    },
+    "local_ssim_min": {
+      "2": 0.82,
+      "4": 0.75,
+      "8": 0.6
+    }
+  }
+}

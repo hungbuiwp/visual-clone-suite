@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>image_diff layout selftest — generic multi-column block on a design canvas</title>
+<style>
+  /* rendered on a dark "design canvas" like a Figma / browser screenshot; variants are injected via ?v= */
+  body{margin:0;background:#5f5f5f;font-family:Arial,Helvetica,sans-serif;padding:0 60px 120px}
+  .panel{width:680px;background:#fff;border-radius:0 0 22px 22px;padding:120px 26px 30px}
+  .logo{font-size:44px;font-weight:700;letter-spacing:1px;color:#3b3b3b;margin:0 0 120px}
+  .logo small{display:block;font-size:18px;font-weight:600;margin:2px 0 0 72px}
+  .cols{display:flex;gap:0}
+  .col{flex:0 0 33.33%}
+  .col h4{font-family:Georgia,serif;font-weight:400;font-size:26px;letter-spacing:1px;margin:0 0 34px;color:#333}
+  .col ul{list-style:none;margin:0;padding:0}
+  .col li{font-size:19px;margin:0 0 22px;color:#222}
+  .copy{text-align:right;font-size:17px;letter-spacing:.5px;margin-top:80px;color:#222}
+  /* DEV variant: last column wraps, default list padding, square corners */
+  body.dev .panel{border-radius:0}
+  body.dev .col{flex:0 0 40%}
+  body.dev .cols{flex-wrap:wrap}
+  body.dev .col ul{padding-left:27px}
+</style></head>
+<body>
+<div class="panel">
+  <div class="logo">LOGO<small>Tagline text</small></div>
+  <div class="cols">
+    <div class="col"><h4>HEADING A</h4><ul><li>First link</li><li>Second link</li><li>Third</li></ul></div>
+    <div class="col"><h4>HEADING BB</h4><ul><li>Another item</li><li>Item two</li><li>Last one</li></ul></div>
+    <div class="col"><h4>HEADING C</h4><ul><li>Option alpha</li><li>Beta</li><li>Gamma option</li></ul></div>
+  </div>
+  <div class="copy">© 2026 Sample</div>
+</div>
+<script>if (location.search.includes('v=dev')) document.body.classList.add('dev');</script>
+</body></html>

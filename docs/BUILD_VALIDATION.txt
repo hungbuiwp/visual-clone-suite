@@ -1,0 +1,7 @@
+stop_gate_no_cert={"decision":"continue","reason":"Visual Clone Suite: active clone session has no deterministic PASS certificate. Continue QA → detect → diagnose → fix → recapture → QA. Do not stop at a mismatch report."}
+stop_gate_with_cert={"decision":"stop"}
+{
+  "known_good": "PASS",
+  "known_bad": "FAIL",
+  "pass": true
+}

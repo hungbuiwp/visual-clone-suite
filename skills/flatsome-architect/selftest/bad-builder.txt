@@ -1,0 +1,1 @@
+[section]<div class="x">X</div>[accordion_item title="Q"]A[/accordion_item][blog_posts posts="doctor"][/section]

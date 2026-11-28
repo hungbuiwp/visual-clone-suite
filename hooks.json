@@ -1,0 +1,52 @@
+{
+  "visual-clone-loop-reminder": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/preinvoke_hint.mjs",
+        "timeout": 5
+      }
+    ]
+  },
+  "visual-clone-stop-gate": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./scripts/stop_gate.mjs",
+        "timeout": 5
+      }
+    ]
+  },
+  "visual-clone-destructive-command-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/destructive_guard_v10.mjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "visual-clone-protected-file-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "write_to_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/protected_file_guard_v10.mjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

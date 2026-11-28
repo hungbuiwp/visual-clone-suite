@@ -1,0 +1,12 @@
+{
+  "source": "user-supplied Flatsome archive",
+  "version": "3.20.9",
+  "builder_element_count": 86,
+  "runtime_shortcode_count": 106,
+  "page_template_count": 18,
+  "official_hooks_reviewed": {
+    "actions": 67,
+    "filters": 67
+  },
+  "note": "No proprietary theme source is included in this plugin."
+}

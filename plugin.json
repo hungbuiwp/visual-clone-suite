@@ -1,0 +1,20 @@
+{
+  "name": "visual-clone-suite",
+  "displayName": "Visual Clone Suite",
+  "version": "11.11.0",
+  "description": "Evidence-driven visual website cloning for Antigravity with reference locking, machine-readable section contracts, source-verified Flatsome architecture, live CSS evidence, responsive/state matrices, safe repair transactions, and fail-closed deterministic QA.",
+  "author": {
+    "name": "hungbuiwp",
+    "url": "https://github.com/hungbuiwp"
+  },
+  "homepage": "https://github.com/hungbuiwp/visual-clone-suite",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hungbuiwp/visual-clone-suite.git"
+  },
+  "suggestedPrompts": [
+    "Clone this reference page into WordPress Flatsome using native UX Builder shortcodes and run visual QA until PASS",
+    "Run section_parity.py between REF and DEV sections and synthesize verified CSS fixes until gatekeeper certifies PASS",
+    "Convert the target reference layout into a Flatsome UX Builder blueprint and lint for zero raw DIVs"
+  ]
+}

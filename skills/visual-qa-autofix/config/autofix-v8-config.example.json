@@ -1,0 +1,39 @@
+{
+  "loop": {
+    "softMaxIterations": 20,
+    "plateauWindow": 3,
+    "minRelativeImprovement": 0.02,
+    "continueOnFail": true,
+    "stopOnlyOn": [
+      "PASS",
+      "BLOCKED",
+      "ABORTED_BY_USER"
+    ]
+  },
+  "repair": {
+    "maxFilesPerIteration": 3,
+    "maxRelatedChangesPerIteration": 8,
+    "requireFixPlan": true,
+    "rollbackOnCriticalRegression": true,
+    "escalateToRebuildAfterHighConfidenceCssFailures": 2
+  },
+  "microComponents": {
+    "enabled": true,
+    "criticalTypes": [
+      "hamburger",
+      "faq-chevron",
+      "social-icon",
+      "feature-icon",
+      "badge",
+      "bullet-icon",
+      "toggle",
+      "checkbox",
+      "radio"
+    ]
+  },
+  "evidence": {
+    "archiveEveryIteration": true,
+    "requireBeforeAfterMetrics": true,
+    "requirePatchDiff": true
+  }
+}

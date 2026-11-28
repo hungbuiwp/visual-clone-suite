@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>hero fixture</title>
+<style>
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff}
+  .top{height:64px;display:flex;align-items:center;gap:28px;padding:0 120px;border-bottom:1px solid #e5e7eb}
+  .top b{font-size:26px;color:#1565d8}.top a{color:#334;text-decoration:none;font-size:14px}
+  .hero{background:linear-gradient(120deg,#d8f5ef,#ffffff 45%,#cfe6ff);padding:60px 0}
+  .wrap{display:flex;align-items:center;gap:40px;max-width:1200px;margin:0 auto;padding:0 24px}
+  .text{flex:0 0 48%}.media{flex:1;text-align:right}
+  .crumb{font-size:13px;color:#1565d8}h1{font-size:44px;color:#1565d8;margin:12px 0}
+  .lead{font-size:18px;font-weight:700;color:#223;margin:0 0 24px}
+  input{display:block;width:100%;box-sizing:border-box;padding:10px 14px;margin:8px 0;border:1px solid #cdd;border-radius:20px;font-size:14px}
+  .btn{display:inline-block;background:#21c7a8;color:#fff;font-weight:700;font-size:12px;padding:10px 22px;border-radius:20px}
+  .media svg{width:100%;max-width:520px;height:auto}
+  /* DEV variant: the text column is narrow and centred, the illustration much smaller */
+  .v-dev .wrap{flex-direction:column;max-width:560px}
+  .v-dev .text{flex:none;width:100%}.v-dev .media{text-align:center}
+  .v-dev .media svg{max-width:300px}
+  /* BLUR variant: same layout, the illustration rendered soft (like an upscaled thumbnail) */
+  .v-blur .media svg{filter:blur(1.6px)}
+</style></head>
+<body>
+<div class="top"><b>LOGO</b><a href="#">Home</a><a href="#">About</a><a href="#">Services</a><a href="#">Prices</a><a href="#">Contact</a></div>
+<section class="hero"><div class="wrap">
+  <div class="text">
+    <div class="crumb">Home / Section</div>
+    <h1>Main heading</h1>
+    <p class="lead">A short supporting sentence that explains the offer in one line</p>
+    <input placeholder="Name"><input placeholder="Phone">
+    <span class="btn">SEND</span>
+  </div>
+  <div class="media">
+    <svg viewBox="0 0 520 420" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="10" width="500" height="400" rx="40" fill="#2b7de9"/>
+      <circle cx="120" cy="120" r="70" fill="#ffd166" stroke="#fff" stroke-width="8"/>
+      <circle cx="390" cy="110" r="55" fill="#ef476f" stroke="#fff" stroke-width="8"/>
+      <polygon points="60,380 200,220 300,380" fill="#06d6a0"/>
+      <polygon points="260,380 380,200 500,380" fill="#118ab2" stroke="#fff" stroke-width="4"/>
+      <rect x="170" y="170" width="190" height="60" rx="10" fill="#fff"/>
+      <text x="265" y="210" font-size="26" font-weight="700" text-anchor="middle" fill="#ef476f">OFFER 2024</text>
+      <text x="120" y="128" font-size="22" font-weight="700" text-anchor="middle" fill="#073b4c">A+</text>
+      <text x="390" y="118" font-size="20" font-weight="700" text-anchor="middle" fill="#fff">NEW</text>
+      <g fill="#fff" opacity=".85"><circle cx="70" cy="250" r="9"/><circle cx="95" cy="275" r="6"/><circle cx="450" cy="250" r="12"/>
+        <circle cx="430" cy="300" r="7"/><rect x="215" y="260" width="30" height="30" transform="rotate(20 230 275)"/>
+        <rect x="320" y="300" width="22" height="22" transform="rotate(35 331 311)"/></g>
+      <path d="M30 60 Q130 0 230 60 T430 60" fill="none" stroke="#fff" stroke-width="6"/>
+    </svg>
+  </div>
+</div></section>
+<script>var m = location.search.match(/v=(\w+)/); if (m) document.body.className = "v-" + m[1];</script>
+</body></html>

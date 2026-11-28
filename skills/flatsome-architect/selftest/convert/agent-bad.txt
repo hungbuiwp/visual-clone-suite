@@ -1,0 +1,23 @@
+[section]
+  <div class="container"><h2>Vì sao chọn chúng tôi</h2></div>
+  [section class="inner"]
+    [row][col span="12"]<p>Nested section</p>[/col][/row]
+  [/section]
+  [row]
+    [col span="3"]
+      [ux_image id="1" width="20"]
+      <h3>Giá tốt</h3><p>Cam kết giá tốt nhất.</p>
+      <a class="button primary" href="/gia">Xem thêm</a>
+    [/col]
+    [col span="3"]
+      [ux_image id="2" width="20"]
+      <h3>Nhanh chóng</h3><p>Giao hàng trong 2 giờ.</p>
+      <p><a href="/giao">Xem thêm</a></p>
+    [/col]
+    [col span="6"]
+      [row][col span="6"]<p>row inside col without row_inner</p>[/col][/row]
+    [/col]
+  [/row]
+  [ux_html]<div class="cards"><div class="card"><img src="a.jpg"><h3>Card</h3></div></div>[/ux_html]
+  <img src="hero.png" style="width:100%;margin-top:20px">
+[/section]

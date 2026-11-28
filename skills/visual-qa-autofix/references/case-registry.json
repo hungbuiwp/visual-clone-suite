@@ -1,0 +1,384 @@
+{
+  "schema": 1,
+  "patterns": [
+    {
+      "id": "micro-hamburger-geometry",
+      "symptom": "Both references contain a hamburger icon but button size, radius, line length, thickness, gaps or centering differ.",
+      "required_detectors": [
+        "micro_component_crop",
+        "container_geometry",
+        "primitive_line_geometry"
+      ],
+      "repair": [
+        "button size/radius/background",
+        "line width/thickness/gap",
+        "centering"
+      ]
+    },
+    {
+      "id": "missing-feature-primitives",
+      "symptom": "Repeated feature items have matching text count but REF includes icons/visual primitives missing in DEV.",
+      "required_detectors": [
+        "repeated_item_inventory",
+        "primitive_presence",
+        "layout_relation"
+      ],
+      "repair": [
+        "restore markup/assets",
+        "restore icon-text relation",
+        "remove compensating wrappers"
+      ]
+    },
+    {
+      "id": "same-asset-wrong-crop",
+      "symptom": "DEV uses the same hero/photo asset but scale/crop/object position differs.",
+      "required_detectors": [
+        "asset_identity",
+        "crop_transform",
+        "critical_media_geometry"
+      ],
+      "repair": [
+        "container aspect",
+        "object-fit/background-size",
+        "object-position/background-position"
+      ]
+    },
+    {
+      "id": "commerce-architecture-mismatch",
+      "symptom": "Product count/data/card structure/badges/prices/actions differ even when a product grid exists on both sides.",
+      "required_detectors": [
+        "data_inventory",
+        "repeated_card_tree",
+        "action_inventory"
+      ],
+      "repair": [
+        "data first",
+        "markup second",
+        "styling last"
+      ]
+    },
+    {
+      "id": "rich-text-style-runs",
+      "symptom": "Text matches semantically but color, italic, weight, decoration or styled phrase boundaries differ.",
+      "required_detectors": [
+        "text_style_runs",
+        "range_geometry"
+      ],
+      "repair": [
+        "restore styled spans/runs",
+        "verify exact range wrapping"
+      ]
+    },
+    {
+      "id": "list-orientation-inventory",
+      "symptom": "Same/similar list content renders horizontal vs vertical, wraps differently, or has missing/reordered items.",
+      "required_detectors": [
+        "item_inventory",
+        "rendered_orientation",
+        "item_order"
+      ],
+      "repair": [
+        "parent layout topology",
+        "child width/wrap",
+        "data order"
+      ]
+    },
+    {
+      "id": "sidebar-toolbar-architecture",
+      "symptom": "Both pages contain filters but one uses a sidebar and the other a toolbar/different control inventory.",
+      "required_detectors": [
+        "component_tree",
+        "control_inventory",
+        "location_relation"
+      ],
+      "repair": [
+        "rebuild filter architecture",
+        "do not approximate with CSS"
+      ]
+    },
+    {
+      "id": "capture-contamination",
+      "symptom": "One comparison contains sticky header/footer/next section/floating control not present in the other.",
+      "required_detectors": [
+        "crop_integrity",
+        "section_selector_capture"
+      ],
+      "repair": [
+        "fix capture selector/state",
+        "do not style page to match contaminated screenshot"
+      ]
+    },
+    {
+      "id": "interactive-state-mismatch",
+      "symptom": "FAQ/tab/carousel/filter/toggle exists on both sides but active/open state differs.",
+      "required_detectors": [
+        "state_manifest",
+        "aria_state",
+        "visual_state"
+      ],
+      "repair": [
+        "state initialization",
+        "interaction logic",
+        "icon/answer visibility"
+      ]
+    },
+    {
+      "id": "compounded-section-spacing",
+      "symptom": "Section padding, inner gap element, and heading margins accumulate vertically, inflating spacing compared to flat reference container model.",
+      "required_detectors": [
+        "box_model_padding_margin",
+        "vertical_stack_geometry",
+        "container_nesting_depth"
+      ],
+      "repair": [
+        "set section padding to 0px",
+        "use discrete gap elements matching reference px",
+        "reset heading/row bottom margins"
+      ]
+    },
+    {
+      "id": "below-fold-lazy-slider-uninitialized",
+      "symptom": "Slider/carousel components below the initial viewport fold defer Flickity/Swiper initialization or arrow rendering via IntersectionObserver, causing capture audit failure or missing navigation controls.",
+      "required_detectors": [
+        "dom_mutation_observer",
+        "scroll_position_trigger",
+        "carousel_cell_geometry"
+      ],
+      "repair": [
+        "scroll element into view and await dynamic layout settling before capture",
+        "verify theme slider navigation classes"
+      ]
+    },
+    {
+      "id": "inverted-slider-nav-parameter",
+      "symptom": "Flatsome native slider shortcode hides or shows navigation controls counter-intuitively (e.g. hide_nav='true' in ux_slider activates .slider-show-nav rather than hiding buttons, or ux_products requires slider_nav_style/slider_nav_position rather than hide_nav).",
+      "required_detectors": [
+        "slider_navigation_visibility",
+        "shortcode_parameter_audit",
+        "computed_control_opacity"
+      ],
+      "repair": [
+        "audit theme shortcode PHP parameter mapping",
+        "set hide_nav='true' on ux_slider for permanent nav",
+        "set class='slider-show-nav' and slider_nav_position='outside' on ux_products"
+      ]
+    },
+    {
+      "id": "image-filter-state-transition",
+      "symptom": "Brand logos, partner badges, or collection cards render with incorrect grayscale or hover color state, or develop duplicate rounded borders due to link vs img background styling.",
+      "required_detectors": [
+        "filter_computed_style",
+        "hover_state_transition",
+        "border_radius_hierarchy"
+      ],
+      "repair": [
+        "apply grayscale(1) to img default and grayscale(0) to hover",
+        "remove link background/border to prevent nested double borders",
+        "apply border-radius directly to img node"
+      ]
+    },
+    {
+      "id": "archive-duplicate-header-collision",
+      "symptom": "Default theme archive title, result counts, or breadcrumbs render alongside custom header layouts, causing duplicate page headings and misaligned breadcrumbs.",
+      "required_detectors": [
+        "component_tree",
+        "archive_structure_audit",
+        "heading_presence"
+      ],
+      "repair": [
+        "suppress flatsome_category_title and woocommerce_show_page_title hooks",
+        "render global breadcrumbs independently"
+      ]
+    },
+    {
+      "id": "embedded-script-kses-leak",
+      "symptom": "Raw JavaScript or jQuery code appears as visible plain text in rendered page content due to WordPress KSES stripping script tags upon post or UX block save.",
+      "required_detectors": [
+        "dom_text_script_leak",
+        "content_sanitization_audit"
+      ],
+      "repair": [
+        "remove raw script tags from post_content and UX blocks",
+        "enqueue scripts via wp_enqueue_script or wp_footer in functions.php"
+      ]
+    },
+    {
+      "id": "static-toc-database-contamination",
+      "symptom": "Rendered post or category shows duplicate or broken Table of Contents due to crawled static table (#muc-luc or #toc_container) conflicting with dynamic frontend TOC generator.",
+      "required_detectors": [
+        "toc_element_inventory",
+        "anchor_link_integrity"
+      ],
+      "repair": [
+        "strip static TOC tables during crawl2wp pipeline",
+        "rely on client-side dynamic TOC generator"
+      ]
+    },
+    {
+      "id": "slider-navigation-arrow-primitive-mismatch",
+      "symptom": "Slider arrows exist but render default theme triangle paths instead of custom SVG icons or outside-positioned navigation assets present in reference.",
+      "required_detectors": [
+        "micro_component_crop",
+        "primitive_svg_geometry",
+        "slider_navigation_visibility"
+      ],
+      "repair": [
+        "inspect and replace default Flickity SVG path with reference SVG asset",
+        "configure slider_nav_position and slider_nav_style"
+      ]
+    },
+    {
+      "id": "accordion-toggle-event-collision-jitter",
+      "symptom": "Clicking accordion item produces animation jitter, stutter, or jarring height jump due to multiple competing click handlers or CSS transition fighting jQuery slideToggle.",
+      "required_detectors": [
+        "event_listener_inventory",
+        "computed_transition_timing",
+        "visual_animation_smoothness"
+      ],
+      "repair": [
+        "remove duplicate jQuery click handlers and let Flatsome native accordion handle toggle",
+        "remove CSS height transitions from animated containers"
+      ]
+    },
+    {
+      "id": "mega-menu-design-blanket-assignment",
+      "symptom": "Single-column dropdown menus are stretched into empty full-width bars, or nested sub-menu columns experience jagged horizontal shift due to negative margin gutters.",
+      "required_detectors": [
+        "menu_layout_geometry",
+        "computed_dropdown_width",
+        "box_model_padding_margin"
+      ],
+      "repair": [
+        "assign full-width only to multi-column mega menus and keep single lists default/vertical",
+        "reset negative margin gutters on .nav-dropdown > .row and ul"
+      ]
+    },
+    {
+      "id": "single-product-container-overflow-or-unwanted-dividers",
+      "symptom": "Single product content breaks out of main container width bounds, displays default decorative heading divider underlines absent in reference, or fails to expand direct add-to-cart button.",
+      "required_detectors": [
+        "container_geometry",
+        "action_inventory",
+        "primitive_line_geometry"
+      ],
+      "repair": [
+        "enforce container width constraint on product rows",
+        "remove is-divider small from heading nodes",
+        "hide quantity input and expand ATC button to 100%"
+      ]
+    },
+    {
+      "id": "pattern-background-heading-discontinuity",
+      "symptom": "Decorative pattern or banner backgrounds behind heading elements terminate prematurely across responsive viewports wider than the raw graphic asset.",
+      "required_detectors": [
+        "container_geometry",
+        "background_size_coverage",
+        "edge_discontinuity"
+      ],
+      "repair": [
+        "apply fluid background scaling (background-size: 100% 100% or cover) and full container width constraint to heading elements"
+      ]
+    },
+    {
+      "id": "product-tabs-to-sequential-content-flow",
+      "symptom": "Product detail components (such as reviews, attributes, or specs) render in tabbed panels instead of sequential inline vertical flow as required by reference.",
+      "required_detectors": [
+        "tab_inventory",
+        "sequential_content_flow",
+        "dom_ancestor_relation"
+      ],
+      "repair": [
+        "decouple tab from woocommerce_product_tabs filter and hook template part to single product action hook (e.g. woocommerce_after_single_product_summary) at appropriate priority"
+      ]
+    },
+    {
+      "id": "icon-font-glyph-missing-or-pseudo-content-empty",
+      "symptom": "Icon element (i, span, [class*='icon']) renders as empty circular background or blank box because the font-family failed to load or pseudo-element ::before has content: none or invalid glyph code.",
+      "required_detectors": [
+        "icon_font_integrity",
+        "pseudo_element_content_validator",
+        "font_face_network_status"
+      ],
+      "repair": [
+        "ensure @font-face is declared with local/theme assets, verify correct unicode glyph code on ::before, and prevent browser fallback to system sans-serif"
+      ]
+    },
+    {
+      "id": "internal-subcontainer-scrollbar-leak",
+      "symptom": "Child container (such as image column, profile photo, or card) has fixed height and overflow-y: auto/scroll, causing an internal scrollbar on mobile instead of expanding naturally with image height.",
+      "required_detectors": [
+        "subcontainer_overflow_scanner",
+        "scrollable_child_detector"
+      ],
+      "repair": [
+        "override child column to height: auto !important; max-height: none !important; overflow: visible !important; overflow-y: visible !important;"
+      ]
+    },
+    {
+      "id": "mobile-card-margin-asymmetry-and-right-shift",
+      "symptom": "Card or container on mobile has unequal left and right margins (e.g. margin-left: 20px, margin-right: 0), causing it to shift towards the right edge and appear off-center.",
+      "required_detectors": [
+        "mobile_margin_symmetry_check",
+        "bounding_box_viewport_balance"
+      ],
+      "repair": [
+        "apply symmetrical mobile margins (e.g. margin-left: 15px; margin-right: 15px; width: calc(100% - 30px); box-sizing: border-box;)"
+      ]
+    },
+    {
+      "id": "infolist-component-icon-title-wrapping",
+      "symptom": "Info-list or callout component intended to have icon on the left drops title and description below the icon due to inline-block whitespace wrapping.",
+      "required_detectors": [
+        "spatial_relative_layout_detector",
+        "inline_block_whitespace_overflow"
+      ],
+      "repair": [
+        "apply display: flex !important; flex-direction: row !important; align-items: flex-start !important; flex-wrap: nowrap !important; to info-list content wrapper"
+      ]
+    },
+    {
+      "id": "carousel-js-uninitialized-fallback-responsive-grid",
+      "symptom": "Slider or carousel markup without active JS initialization causes large horizontal scroll trap (3000px+) and inner scrollbars.",
+      "root_cause": "Legacy page builder carousel (UABB/Elementor) uses flex-flow row nowrap overflow-x: auto as CSS fallback when carousel JS (slick) is absent.",
+      "detector": "scrollWidth > clientWidth * 1.5 && (!el.classList.contains(\"slick-initialized\") && !el.classList.contains(\"flickity-enabled\"))",
+      "remedy": "Apply :not(.slick-slider):not(.flickity-enabled) selector with display: flex; flex-wrap: wrap; overflow: visible; width: 33.333% (desktop) / 100% (mobile) to cleanly present as native responsive grid."
+    },
+    {
+      "id": "responsive-clamp-overridden-by-fixed-important",
+      "symptom": "Fluid typography or spacing rule using clamp()/vw/@media is silently ignored at intermediate laptop viewports (e.g. 1024px) because a higher-specificity or later selector sets a fixed px value with !important.",
+      "required_detectors": [
+        "css_used_cascade_conflict_detector",
+        "cdp_matched_styles_specificity_audit",
+        "intermediate_viewport_sweep_1024"
+      ],
+      "repair": [
+        "raise responsive clamp() selector specificity to match or exceed the fixed !important rule",
+        "scope fixed px rules to min-width media queries or replace them with fluid clamp() values"
+      ]
+    },
+    {
+      "id": "headless-overlay-vs-real-chrome-scrollbar-100vw-delta",
+      "symptom": "Headless Playwright Chromium renders 0px overlay scrollbars (clientWidth == innerWidth == 1440px), hiding 15px horizontal overflow and line-wrap shifts that occur in Real Google Chrome on Windows (clientWidth == 1425px).",
+      "required_detectors": [
+        "real_chrome_channel_comparison",
+        "scrollbar_width_clientwidth_delta",
+        "full_bleed_100vw_overflow_scanner"
+      ],
+      "repair": [
+        "audit with --real-chrome (channel=chrome) to match native OS scrollbar and DirectWrite GPU font metrics",
+        "use width: 100% instead of 100vw on full-bleed containers to prevent 15px horizontal scrollbar overflow"
+      ]
+    },
+    {
+      "id": "double-escaped-pseudo-icon-content-backslash",
+      "symptom": "Pseudo-element ::before or ::after displays raw characters like \\e900 or \\f105 instead of the icon font glyph because the CSS content string was double-escaped during generation or database save.",
+      "required_detectors": [
+        "escaped_pseudo_content_leak",
+        "pseudo_element_content_validator"
+      ],
+      "repair": [
+        "replace double-escaped content with single-escaped unicode glyph (e.g. \\e900) and ensure matching icon font-family is loaded"
+      ]
+    }
+  ]
+}

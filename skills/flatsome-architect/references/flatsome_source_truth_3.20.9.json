@@ -1,0 +1,42 @@
+{
+  "theme_version_basis": "3.20.9",
+  "runtime_shortcode_count": 106,
+  "builder_shortcode_count_public": 86,
+  "builder_shortcode_count_including_internal_root": 87,
+  "runtime_shortcode_examples": [
+    "section",
+    "row",
+    "col",
+    "ux_stack",
+    "ux_image_box",
+    "featured_box",
+    "text_box",
+    "button",
+    "gap",
+    "tabgroup",
+    "tab",
+    "accordion",
+    "accordion-item",
+    "ux_menu",
+    "ux_menu_link",
+    "blog_posts",
+    "ux_products"
+  ],
+  "source_verified": {
+    "blog_posts_posts_parameter_is_count": true,
+    "blog_posts_query_hardcodes_post_type_post": true,
+    "accordion_item_runtime_tag": true,
+    "gap_supports_height_sm": true,
+    "gap_supports_height_md": true,
+    "col_default_padding_bottom_30_rule_exists": true,
+    "nested_row_negative_15_rule_exists": true,
+    "row_after_clearfix_exists": true,
+    "col_inner_clearfix_rule_exists": false,
+    "row_full_width_rule_exists": true,
+    "container_row_default_max_width_1080": true,
+    "fl_icons_protected_with_important": true,
+    "page_blank_is_full_width_template": true,
+    "default_page_wraps_content_in_row_main_col_inner": true
+  },
+  "note": "Only metadata/facts derived from user-provided theme source are included; proprietary source is not redistributed."
+}

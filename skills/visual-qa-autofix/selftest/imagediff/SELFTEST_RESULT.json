@@ -1,0 +1,954 @@
+{
+  "all_passed": true,
+  "layout": {
+    "footer_columns_wrap": [
+      true,
+      "FAIL",
+      [
+        "block_moved",
+        "container_radius",
+        "grid_columns",
+        "indent",
+        "region_moved",
+        "soft_tone"
+      ]
+    ],
+    "footer_same_other_zoom": [
+      true,
+      "PASS",
+      []
+    ],
+    "hero_moved_and_resized": [
+      true,
+      "FAIL",
+      [
+        "background_pattern",
+        "region_moved",
+        "region_scaled",
+        "soft_tone",
+        "text_extra"
+      ]
+    ],
+    "hero_image_blurry": [
+      true,
+      "FAIL",
+      [
+        "image_blurry",
+        "text_extra"
+      ]
+    ],
+    "browser_chrome_ignored": [
+      true,
+      "PASS",
+      []
+    ],
+    "browser_chrome_real_diff": [
+      true,
+      "FAIL",
+      [
+        "background_pattern",
+        "region_moved",
+        "region_scaled",
+        "soft_tone",
+        "text_extra"
+      ]
+    ],
+    "cards_4_to_3_plus_1": [
+      true,
+      "FAIL",
+      [
+        "grid_columns",
+        "indent",
+        "region_moved",
+        "soft_tone"
+      ]
+    ],
+    "cards_swapped": [
+      true,
+      "FAIL",
+      [
+        "block_moved",
+        "region_moved",
+        "repeated_small_shapes"
+      ]
+    ],
+    "heading_block_centered": [
+      true,
+      "FAIL",
+      [
+        "block_moved",
+        "crop_contamination",
+        "indent",
+        "region_moved",
+        "repeated_small_shapes",
+        "shape_or_content",
+        "soft_tone",
+        "text_align",
+        "text_position",
+        "text_width"
+      ]
+    ]
+  },
+  "image_ref_fix_loop": {
+    "ok": true,
+    "footer_layout_fixed": true,
+    "issues_per_round": {
+      "1440": [
+        11,
+        7,
+        8,
+        8,
+        8
+      ],
+      "375": [
+        16,
+        14,
+        16,
+        16,
+        16
+      ]
+    },
+    "padding_fix_found": true
+  },
+  "good_pass": "5/5",
+  "bad_detected": "29/29",
+  "corpus_detected": "18/18",
+  "details": {
+    "good": {
+      "identical_live": {
+        "status": "PASS",
+        "ok": true,
+        "findings": []
+      },
+      "figma_antialias": {
+        "status": "PASS",
+        "ok": true,
+        "findings": []
+      },
+      "jpeg_q85_444": {
+        "status": "PASS",
+        "ok": true,
+        "findings": []
+      },
+      "bg_dE_0.4": {
+        "status": "PASS",
+        "ok": true,
+        "findings": []
+      },
+      "shift_1px": {
+        "status": "PASS",
+        "ok": true,
+        "findings": []
+      }
+    },
+    "bad": {
+      "faint_pattern_missing": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "background_pattern",
+            "missing_detail"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "missing_detail"
+          ],
+          "ok": true
+        }
+      },
+      "justify_vs_left": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "horizontal_shift",
+            "missing_detail",
+            "repeated_small_shapes",
+            "shape_or_content",
+            "text_width"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "horizontal_shift",
+            "region_scaled",
+            "repeated_small_shapes",
+            "shape_or_content",
+            "text_width"
+          ],
+          "ok": true
+        }
+      },
+      "paragraph_wrap": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "block_missing",
+            "missing_detail",
+            "region_moved",
+            "repeated_small_shapes",
+            "shape_or_content",
+            "soft_tone",
+            "spacing"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "block_missing",
+            "missing_detail",
+            "region_moved",
+            "repeated_small_shapes",
+            "soft_tone",
+            "spacing"
+          ],
+          "ok": true
+        }
+      },
+      "heading_weight": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "line_wrap",
+            "repeated_small_shapes",
+            "shape_or_content",
+            "text_weight",
+            "text_width"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "extra_detail",
+            "line_wrap",
+            "repeated_small_shapes",
+            "shape_or_content",
+            "text_weight",
+            "text_width"
+          ],
+          "ok": true
+        }
+      },
+      "number_size": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "repeated_small_shapes",
+            "shape_or_content",
+            "soft_tone",
+            "text_size"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "shape_or_content",
+            "soft_tone",
+            "text_size"
+          ],
+          "ok": true
+        }
+      },
+      "body_text_1px": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "background_pattern",
+            "block_missing",
+            "height",
+            "region_moved",
+            "region_scaled",
+            "shape_or_content",
+            "soft_tone",
+            "spacing"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "block_missing",
+            "height",
+            "region_moved",
+            "region_scaled",
+            "repeated_small_shapes",
+            "shape_or_content",
+            "soft_tone",
+            "spacing",
+            "text_width"
+          ],
+          "ok": true
+        }
+      },
+      "text_color_lighter": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "repeated_small_shapes",
+            "shape_or_content",
+            "text_color",
+            "text_weight"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "text_color"
+          ],
+          "ok": true
+        }
+      },
+      "letter_spacing": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "line_wrap",
+            "missing_detail",
+            "repeated_small_shapes",
+            "shape_or_content"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "line_wrap",
+            "missing_detail",
+            "repeated_small_shapes",
+            "shape_or_content"
+          ],
+          "ok": true
+        }
+      },
+      "gap_8px": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "background_pattern",
+            "height",
+            "shape_or_content",
+            "soft_tone",
+            "spacing"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "height",
+            "shape_or_content",
+            "soft_tone",
+            "spacing"
+          ],
+          "ok": true
+        }
+      },
+      "icon_missing": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "missing_detail",
+            "text_missing"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "missing_detail",
+            "text_missing"
+          ],
+          "ok": true
+        }
+      },
+      "radius_10_to_2": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "repeated_small_shapes"
+          ],
+          "ok": true
+        }
+      },
+      "shadow_removed": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "missing_detail",
+            "shape_or_content",
+            "soft_tone"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "missing_detail",
+            "repeated_small_shapes",
+            "soft_tone"
+          ],
+          "ok": true
+        }
+      },
+      "card_bg": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "color_fill",
+            "repeated_small_shapes"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "shape_or_content"
+          ],
+          "ok": true
+        }
+      },
+      "section_bg": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "background_tone",
+            "repeated_small_shapes"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "background_tone"
+          ],
+          "ok": true
+        }
+      },
+      "sticky_header_in_crop": {
+        "live": {
+          "status": "FAIL",
+          "types": [
+            "extra_detail"
+          ],
+          "ok": true
+        },
+        "figma": {
+          "status": "FAIL",
+          "types": [
+            "extra_detail"
+          ],
+          "ok": true
+        }
+      }
+    },
+    "corpus": {
+      "about_us_01_hero_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "extra_detail",
+          "grid_columns",
+          "line_wrap",
+          "missing_detail",
+          "region_moved",
+          "shape_or_content",
+          "soft_tone",
+          "text_align",
+          "text_color",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_weight",
+          "text_width"
+        ]
+      },
+      "about_us_02_partners_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "repeated_small_shapes",
+          "text_missing"
+        ]
+      },
+      "about_us_03_mission_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "block_unmatched",
+          "crop_contamination",
+          "horizontal_shift",
+          "line_wrap",
+          "missing_detail",
+          "region_scaled",
+          "shape_or_content",
+          "soft_tone",
+          "spacing",
+          "text_align",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_width"
+        ]
+      },
+      "about_us_04_why_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "extra_detail",
+          "horizontal_shift",
+          "missing_detail",
+          "shape_or_content",
+          "soft_tone",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_weight",
+          "text_width"
+        ]
+      },
+      "about_us_05_instructors_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "block_moved",
+          "block_unmatched",
+          "crop_contamination",
+          "grid_columns",
+          "horizontal_shift",
+          "indent",
+          "line_wrap",
+          "missing_detail",
+          "region_moved",
+          "shape_or_content",
+          "soft_tone",
+          "spacing",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_weight",
+          "text_width"
+        ]
+      },
+      "about_us_06_student_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "line_wrap",
+          "missing_detail",
+          "region_moved",
+          "shape_or_content",
+          "soft_tone",
+          "text_color",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_weight",
+          "text_width"
+        ]
+      },
+      "about_us_07_cta_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_tone",
+          "block_missing",
+          "extra_detail",
+          "height",
+          "horizontal_shift",
+          "indent",
+          "missing_detail",
+          "region_scaled",
+          "shape_or_content",
+          "spacing",
+          "text_position",
+          "text_size",
+          "text_width"
+        ]
+      },
+      "enterprise_training_01_hero_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "background_tone",
+          "extra_detail",
+          "grid_columns",
+          "indent",
+          "line_wrap",
+          "missing_detail",
+          "shape_or_content",
+          "soft_tone",
+          "text_align",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_weight",
+          "text_width"
+        ]
+      },
+      "enterprise_training_02_problems_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "extra_detail",
+          "horizontal_shift",
+          "line_wrap",
+          "missing_detail",
+          "shape_or_content",
+          "soft_tone",
+          "text_align",
+          "text_color",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_width"
+        ]
+      },
+      "enterprise_training_03_catalogs_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "block_moved",
+          "block_unmatched",
+          "crop_contamination",
+          "grid_columns",
+          "horizontal_shift",
+          "indent",
+          "line_wrap",
+          "missing_detail",
+          "region_moved",
+          "shape_or_content",
+          "soft_tone",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_size",
+          "text_width"
+        ]
+      },
+      "enterprise_training_04_solutions_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "block_unmatched",
+          "crop_contamination",
+          "extra_detail",
+          "horizontal_shift",
+          "line_wrap",
+          "missing_detail",
+          "shape_or_content",
+          "soft_tone",
+          "spacing",
+          "text_align",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_weight",
+          "text_width"
+        ]
+      },
+      "enterprise_training_05_instructors_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "block_moved",
+          "block_unmatched",
+          "crop_contamination",
+          "extra_detail",
+          "grid_columns",
+          "indent",
+          "line_wrap",
+          "missing_detail",
+          "region_moved",
+          "shape_or_content",
+          "soft_tone",
+          "spacing",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_weight",
+          "text_width"
+        ]
+      },
+      "enterprise_training_06_process_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "block_missing",
+          "block_moved",
+          "block_unmatched",
+          "crop_contamination",
+          "extra_detail",
+          "horizontal_shift",
+          "indent",
+          "line_wrap",
+          "missing_detail",
+          "region_moved",
+          "shape_or_content",
+          "soft_tone",
+          "spacing",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_width"
+        ]
+      },
+      "enterprise_training_07_cta_form_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "block_moved",
+          "block_unmatched",
+          "crop_contamination",
+          "extra_detail",
+          "grid_columns",
+          "horizontal_shift",
+          "indent",
+          "shape_or_content",
+          "soft_tone",
+          "spacing",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_width"
+        ]
+      },
+      "enterprise_training_08_faqs_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "block_missing",
+          "block_unmatched",
+          "crop_contamination",
+          "extra_detail",
+          "missing_detail",
+          "shape_or_content",
+          "soft_tone",
+          "spacing",
+          "text_color",
+          "text_extra",
+          "text_width"
+        ]
+      },
+      "enterprise_training_09_closing_cta_desk_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "background_tone",
+          "block_missing",
+          "block_moved",
+          "grid_columns",
+          "height",
+          "line_wrap",
+          "region_scaled",
+          "soft_tone",
+          "spacing",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_width"
+        ]
+      },
+      "page_shop_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "background_tone",
+          "block_unmatched",
+          "extra_detail",
+          "grid_columns",
+          "indent",
+          "line_wrap",
+          "missing_detail",
+          "shape_or_content",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_weight",
+          "text_width"
+        ]
+      },
+      "s03_picks_sbs.png": {
+        "status": "FAIL",
+        "ok": true,
+        "types": [
+          "background_pattern",
+          "block_moved",
+          "block_unmatched",
+          "extra_detail",
+          "grid_columns",
+          "indent",
+          "line_wrap",
+          "missing_detail",
+          "region_scaled",
+          "soft_tone",
+          "spacing",
+          "text_color",
+          "text_extra",
+          "text_missing",
+          "text_position",
+          "text_size",
+          "text_weight",
+          "text_width"
+        ]
+      }
+    },
+    "layout": {
+      "footer_columns_wrap": {
+        "ok": true,
+        "status": "FAIL",
+        "types": [
+          "block_moved",
+          "container_radius",
+          "grid_columns",
+          "indent",
+          "region_moved",
+          "soft_tone"
+        ]
+      },
+      "footer_same_other_zoom": {
+        "ok": true,
+        "status": "PASS",
+        "types": []
+      },
+      "hero_moved_and_resized": {
+        "ok": true,
+        "status": "FAIL",
+        "types": [
+          "background_pattern",
+          "region_moved",
+          "region_scaled",
+          "soft_tone",
+          "text_extra"
+        ],
+        "first": "V01 region_moved: content moved +320px horizontally and -82px vertically vs REF — DEV cent"
+      },
+      "hero_image_blurry": {
+        "ok": true,
+        "status": "FAIL",
+        "types": [
+          "image_blurry",
+          "text_extra"
+        ]
+      },
+      "browser_chrome_ignored": {
+        "ok": true,
+        "status": "PASS",
+        "notes": [
+          "browser UI removed from both screenshots: top 96px, right 12px"
+        ],
+        "types": []
+      },
+      "browser_chrome_real_diff": {
+        "ok": true,
+        "status": "FAIL",
+        "types": [
+          "background_pattern",
+          "region_moved",
+          "region_scaled",
+          "soft_tone",
+          "text_extra"
+        ]
+      },
+      "cards_4_to_3_plus_1": {
+        "ok": true,
+        "status": "FAIL",
+        "types": [
+          "grid_columns",
+          "indent",
+          "region_moved",
+          "soft_tone"
+        ]
+      },
+      "cards_swapped": {
+        "ok": true,
+        "status": "FAIL",
+        "types": [
+          "block_moved",
+          "region_moved",
+          "repeated_small_shapes"
+        ]
+      },
+      "heading_block_centered": {
+        "ok": true,
+        "status": "FAIL",
+        "types": [
+          "block_moved",
+          "crop_contamination",
+          "indent",
+          "region_moved",
+          "repeated_small_shapes",
+          "shape_or_content",
+          "soft_tone",
+          "text_align",
+          "text_position",
+          "text_width"
+        ]
+      }
+    },
+    "image_ref_fix_loop": {
+      "ok": true,
+      "footer_layout_fixed": true,
+      "issues_per_round": {
+        "1440": [
+          11,
+          7,
+          8,
+          8,
+          8
+        ],
+        "375": [
+          16,
+          14,
+          16,
+          16,
+          16
+        ]
+      },
+      "padding_fix_found": true,
+      "patch": "/* Visual Clone Suite v11 - VERIFIED candidate patch (injection-tested on DEV).\n   section: .clone-features\n   Prefer UX Builder attributes where listed in parity-report.md; rerun without --fix for the final measurement. */\n/* desktop */\n@media (min-width: 850px) {\n  .clone-features {\n    padding-top: 80px;\n    background-color: #f5f5f5;\n  }\n  .clone-features h2.title {\n    color: #262626;\n  }\n  .clone-features > div.section-content.relative > div.row:nth-child(2) > div.col.feat:nth-child(2) > div.col-inner.box > div.icon-box-text > div.text > p {\n    text-wrap: balance;\n  }\n}\n/* UX hygiene at intermediate widths (verified by re-running the responsive sweep) */\n@media (min-width: 850px) {\n  .clone-features > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > p:nth-child(1) {\n    text-wrap: balance;\n  }\n}\n@media (min-width: 550px) and (max-width: 849px) {\n  .clone-features > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > p:nth-child(1) {\n    text-wrap: balance;\n  }\n  .clone-features > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > p:nth-child(1) {\n    text-wrap: balance;\n  }\n}\n@media (max-width: 549px) {\n  .clone-features > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > p:nth-child(1) {\n    text-wrap: balance;\n  }\n}\n"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "10.0",
+  "id": "x",
+  "source": {
+    "type": "screenshot",
+    "locator": "ref"
+  },
+  "viewport": {
+    "width": 100,
+    "height": 100,
+    "deviceScaleFactor": 1
+  },
+  "root": {
+    "width": 100,
+    "height": 65
+  },
+  "domains": {
+    "semantics": {
+      "headings": [
+        "A"
+      ],
+      "controls": [],
+      "lists": [],
+      "textInventory": [
+        "A"
+      ]
+    },
+    "typography": {
+      "items": [
+        {
+          "tag": "h2",
+          "text": "A",
+          "fontFamily": "Test",
+          "fontSize": "20px",
+          "lineCount": 1
+        }
+      ]
+    },
+    "assets": {
+      "items": [
+        {
+          "semanticKey": "wrong"
+        }
+      ]
+    },
+    "topology": {
+      "directChildren": [
+        {
+          "index": 0,
+          "tag": "section",
+          "display": "block",
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 65
+        }
+      ]
+    },
+    "repeatedItems": {
+      "count": 2
+    }
+  },
+  "confidence": {
+    "source": "high"
+  },
+  "unknowns": []
+}

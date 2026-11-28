@@ -1,0 +1,59 @@
+{
+  "version": "8.2.1",
+  "status": "PASS",
+  "plugin_manifest": {
+    "valid": true,
+    "fields": [
+      "$schema",
+      "name",
+      "description"
+    ]
+  },
+  "rules": {
+    "clone-workflow.md": {
+      "valid": true,
+      "trigger": "model_decision"
+    },
+    "flatsome-native-first.md": {
+      "valid": true,
+      "trigger": "model_decision"
+    },
+    "qa-autofix.md": {
+      "valid": true,
+      "trigger": "model_decision"
+    }
+  },
+  "skills": {
+    "clone-orchestrator": true,
+    "flatsome-ux-builder": true,
+    "qa-case-updater": true,
+    "visual-qa-autofix": true
+  },
+  "agents": {
+    "qa-auditor.md": true,
+    "repair-agent.md": true
+  },
+  "hooks": {
+    "valid_json": true,
+    "names": [
+      "visual-clone-loop-reminder",
+      "visual-clone-stop-gate"
+    ]
+  },
+  "python_syntax": {
+    "scripts/validate_antigravity_plugin.py": true,
+    "skills/flatsome-ux-builder/scripts/extract_flatsome_catalog.py": true,
+    "skills/visual-qa-autofix/scripts/autofix_controller.py": true,
+    "skills/visual-qa-autofix/scripts/compare_layout_graph.py": true,
+    "skills/visual-qa-autofix/scripts/compare_visual.py": true,
+    "skills/visual-qa-autofix/scripts/compare_visual_v82.py": true,
+    "skills/visual-qa-autofix/scripts/gatekeeper.py": true,
+    "skills/visual-qa-autofix/scripts/merge_gate_results.py": true,
+    "skills/visual-qa-autofix/scripts/repair_planner_v82.py": true,
+    "skills/visual-qa-autofix/scripts/run_micro_selftest_v82.py": true,
+    "skills/visual-qa-autofix/scripts/run_real_corpus_v82.py": true,
+    "skills/visual-qa-autofix/scripts/run_selftest.py": true,
+    "skills/visual-qa-autofix/scripts/semantic_compare.py": true
+  },
+  "errors": []
+}

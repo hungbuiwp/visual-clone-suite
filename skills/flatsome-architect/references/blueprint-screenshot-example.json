@@ -1,0 +1,57 @@
+{
+  "schema": "vcs-ux-blueprint-1",
+  "source": {"url": "screenshot: why-us-1440.png + why-us-375.png", "selector": "-", "viewports": [[1440, 900], [375, 812]]},
+  "expected_counts": {"section": 2, "banner": 1, "featured_box": 3, "image_box": 2, "button": 3},
+  "page": {
+    "type": "page",
+    "sections": [
+      {
+        "type": "section",
+        "attrs": {"class": "clone-hero", "padding": "0px"},
+        "children": [
+          {"type": "banner", "attrs": {"height": "560px", "height__sm": "420px", "bg": "{{asset:hero-bg}}", "bg_overlay": "rgba(0,0,0,0.35)"},
+           "children": [
+             {"type": "text_box", "attrs": {"width": "45", "width__sm": "90", "position_x": "10", "position_x__sm": "50", "position_y": "50", "text_align": "left", "text_align__sm": "center", "text_color": "light"},
+              "children": [
+                {"type": "text", "html": "<h1>Headline from the screenshot</h1>\n<p>Sub copy from the screenshot.</p>"},
+                {"type": "stack", "attrs": {"direction": "row", "gap": "1", "distribute": "start"},
+                 "children": [
+                   {"type": "button", "attrs": {"text": "Primary CTA", "link": "/cta", "radius": "6"}},
+                   {"type": "button", "attrs": {"text": "Secondary", "link": "/more", "style": "outline", "radius": "6", "color": "white"}}
+                 ]}
+              ]}
+           ]}
+        ]
+      },
+      {
+        "type": "section",
+        "attrs": {"class": "clone-why", "bg_color": "#f5f7fa", "padding": "70px", "padding__sm": "40px"},
+        "children": [
+          {"type": "row", "attrs": {}, "cols": [
+            {"attrs": {"span": "12", "align": "center"}, "children": [{"type": "text", "html": "<h2>Section title</h2>"}]}
+          ]},
+          {"type": "row", "attrs": {"width": "custom", "custom_width": "1200px", "v_align": "equal"}, "cols": [
+            {"attrs": {"span": "4", "span__sm": "12", "bg_color": "#ffffff", "bg_radius": "8", "depth": "2", "padding": "28px"},
+             "children": [{"type": "featured_box", "attrs": {"img": "{{asset:icon-1}}", "img_width": "48", "pos": "top", "inline_svg": "true"},
+                           "children": [{"type": "text", "html": "<h3>Feature one</h3>\n<p>Body text.</p>"}]}]},
+            {"attrs": {"span": "4", "span__sm": "12", "bg_color": "#ffffff", "bg_radius": "8", "depth": "2", "padding": "28px"},
+             "children": [{"type": "featured_box", "attrs": {"img": "{{asset:icon-2}}", "img_width": "48", "pos": "top", "inline_svg": "true"},
+                           "children": [{"type": "text", "html": "<h3>Feature two</h3>\n<p>Body text.</p>"}]}]},
+            {"attrs": {"span": "4", "span__sm": "12", "bg_color": "#ffffff", "bg_radius": "8", "depth": "2", "padding": "28px"},
+             "children": [{"type": "featured_box", "attrs": {"img": "{{asset:icon-3}}", "img_width": "48", "pos": "top", "inline_svg": "true"},
+                           "children": [{"type": "text", "html": "<h3>Feature three</h3>\n<p>Body text.</p>"},
+                                        {"type": "button", "attrs": {"text": "Learn more", "link": "/three", "style": "link"}}]}]}
+          ]},
+          {"type": "row", "attrs": {"width": "custom", "custom_width": "1200px"}, "cols": [
+            {"attrs": {"span": "6", "span__sm": "12"},
+             "children": [{"type": "image_box", "attrs": {"img": "{{asset:photo-1}}", "text_pos": "bottom", "image_height": "60%", "text_align": "left", "text_padding": "20px", "text_bg": "#ffffff", "depth": "1", "link": "/p1"},
+                           "children": [{"type": "text", "html": "<h3>Photo card one</h3>\n<p>Caption.</p>"}]}]},
+            {"attrs": {"span": "6", "span__sm": "12"},
+             "children": [{"type": "image_box", "attrs": {"img": "{{asset:photo-2}}", "text_pos": "bottom", "image_height": "60%", "text_align": "left", "text_padding": "20px", "text_bg": "#ffffff", "depth": "1", "link": "/p2"},
+                           "children": [{"type": "text", "html": "<h3>Photo card two</h3>\n<p>Caption.</p>"}]}]}
+          ]}
+        ]
+      }
+    ]
+  }
+}

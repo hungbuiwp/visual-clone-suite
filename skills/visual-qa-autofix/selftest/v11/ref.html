@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REF — custom framework</title>
+<style>
+  *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff}
+  .top-bar{position:fixed;top:0;left:0;right:0;height:50px;background:#111;color:#fff;z-index:9;padding:15px}
+  .spacer{height:120px}
+  #features{background:#f5f5f5;padding:80px 0 70px}
+  .container{max-width:1200px;margin:0 auto;padding:0 15px}
+  .features-title{font-size:36px;line-height:1.2;font-weight:700;color:#333;text-align:center;margin:0 0 40px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+  .card{background:#fff;border-radius:8px;padding:24px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+  .card svg{display:block;width:48px;height:48px;margin:0 0 16px}
+  .card h3{font-size:20px;line-height:1.3;font-weight:600;color:#222;margin:0 0 10px}
+  .card p{font-size:16px;line-height:1.6;color:#666;margin:0 0 18px}
+  .card img{display:block;width:100%;height:120px;object-fit:cover;border-radius:4px;margin:0 0 16px}
+  .btn{display:inline-block;padding:10px 20px;background:#e63;color:#fff;border-radius:6px;text-decoration:none;font-size:14px;font-weight:700}
+  .btn:hover{background:#c43d1f;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+  @media (max-width:549px){ .grid{grid-template-columns:1fr} .features-title{font-size:28px} }
+  .after{height:400px}
+</style></head>
+<body>
+<div class="top-bar">Sticky header</div>
+<div class="spacer"></div>
+<section id="features"><div class="container">
+  <h2 class="features-title">Vì sao chọn chúng tôi</h2>
+  <div class="grid">
+    <div class="card"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#e63"/></svg>
+      <h3>Giá tốt</h3><p>Cam kết giá tốt nhất thị trường cho mọi khách hàng.</p><a class="btn" href="/gia">Xem thêm</a></div>
+    <div class="card"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" fill="#e63"/></svg>
+      <h3>Nhanh chóng</h3><p>Giao hàng trong 2 giờ tại nội thành.</p><a class="btn" href="/giao">Xem thêm</a></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M12 2 L22 22 L2 22 Z" fill="#e63"/></svg>
+      <h3>Uy tín</h3><img src="photo-a.png" alt="Kho hàng"><a class="btn" href="/uy-tin">Xem thêm</a></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M2 12 H22 M12 2 V22" stroke="#e63" stroke-width="4"/></svg>
+      <h3>Hỗ trợ 24/7</h3><p>Đội ngũ chăm sóc khách hàng luôn sẵn sàng.</p><a class="btn" href="/ho-tro">Xem thêm</a></div>
+  </div>
+</div></section>
+<div class="after"></div>
+</body></html>

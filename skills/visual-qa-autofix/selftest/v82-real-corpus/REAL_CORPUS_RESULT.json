@@ -1,0 +1,1109 @@
+{
+  "cases": 18,
+  "all_known_bad_failed": true,
+  "details": {
+    "about_us_01_hero_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_mismatch",
+        "global_ssim",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0"
+      ],
+      "global": {
+        "ssim": 0.8552560750552444,
+        "pixel_mismatch": 0.07469077438154877,
+        "foreground_mismatch": 0.0880040543502082,
+        "edge_mismatch": 0.05815220508114928,
+        "edge_chamfer_px": 1.1855930984020233
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 243,
+          "density": 0.94921875,
+          "box": [
+            133,
+            204,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 683,
+          "density": 0.6669921875,
+          "box": [
+            178,
+            203,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2371,
+          "density": 0.578857421875,
+          "box": [
+            141,
+            204,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "about_us_02_partners_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0"
+      ],
+      "global": {
+        "ssim": 0.8068057765228217,
+        "pixel_mismatch": 0.09280623940994717,
+        "foreground_mismatch": 0.33124332977588045,
+        "edge_mismatch": 0.11878727634194831,
+        "edge_chamfer_px": 3.1937219500541687
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 237,
+          "density": 0.92578125,
+          "box": [
+            272,
+            31,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 620,
+          "density": 0.60546875,
+          "box": [
+            271,
+            22,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 1090,
+          "density": 0.26611328125,
+          "box": [
+            270,
+            0,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "about_us_03_mission_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0"
+      ],
+      "global": {
+        "ssim": 0.8075953075878808,
+        "pixel_mismatch": 0.08350243389179876,
+        "foreground_mismatch": 0.2621929358801559,
+        "edge_mismatch": 0.15076122058920452,
+        "edge_chamfer_px": 4.767322301864624
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            884,
+            1,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 597,
+          "density": 0.5830078125,
+          "box": [
+            138,
+            94,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2163,
+          "density": 0.528076171875,
+          "box": [
+            130,
+            95,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "about_us_04_why_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0"
+      ],
+      "global": {
+        "ssim": 0.8186601938961607,
+        "pixel_mismatch": 0.07296108119884225,
+        "foreground_mismatch": 0.29662873365967846,
+        "edge_mismatch": 0.12369490465770554,
+        "edge_chamfer_px": 7.078666776418686
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 239,
+          "density": 0.93359375,
+          "box": [
+            136,
+            151,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 661,
+          "density": 0.6455078125,
+          "box": [
+            579,
+            216,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2137,
+          "density": 0.521728515625,
+          "box": [
+            124,
+            100,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "about_us_05_instructors_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.757194151725163,
+        "pixel_mismatch": 0.10517472420169115,
+        "foreground_mismatch": 0.22665976410012453,
+        "edge_mismatch": 0.32403891950738245,
+        "edge_chamfer_px": 5.012881875038147
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            921,
+            15,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 1011,
+          "density": 0.9873046875,
+          "box": [
+            896,
+            8,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2270,
+          "density": 0.55419921875,
+          "box": [
+            404,
+            506,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "about_us_06_student_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.7779112309502949,
+        "pixel_mismatch": 0.10201971164077463,
+        "foreground_mismatch": 0.16333929598160096,
+        "edge_mismatch": 0.14239928207429248,
+        "edge_chamfer_px": 1.5629188418388367
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 253,
+          "density": 0.98828125,
+          "box": [
+            323,
+            42,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 877,
+          "density": 0.8564453125,
+          "box": [
+            309,
+            37,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2614,
+          "density": 0.63818359375,
+          "box": [
+            309,
+            25,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "about_us_07_cta_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "col_projection",
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "global_ssim",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.8815322873895266,
+        "pixel_mismatch": 0.05257763686618819,
+        "foreground_mismatch": 0.08323413017599177,
+        "edge_mismatch": 0.29106960950764005,
+        "edge_chamfer_px": 17.175833225250244
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            838,
+            223,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 721,
+          "density": 0.7041015625,
+          "box": [
+            831,
+            208,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 1576,
+          "density": 0.384765625,
+          "box": [
+            468,
+            96,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "enterprise_training_01_hero_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0"
+      ],
+      "global": {
+        "ssim": 0.7900135860280667,
+        "pixel_mismatch": 0.10071115242539128,
+        "foreground_mismatch": 0.1659467008379301,
+        "edge_mismatch": 0.09205528381602271,
+        "edge_chamfer_px": 2.7329207062721252
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 244,
+          "density": 0.953125,
+          "box": [
+            833,
+            541,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 654,
+          "density": 0.638671875,
+          "box": [
+            145,
+            254,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2410,
+          "density": 0.58837890625,
+          "box": [
+            113,
+            220,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "enterprise_training_02_problems_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0"
+      ],
+      "global": {
+        "ssim": 0.8056794582214599,
+        "pixel_mismatch": 0.08701136152272304,
+        "foreground_mismatch": 0.3068602664844551,
+        "edge_mismatch": 0.16860177309752036,
+        "edge_chamfer_px": 7.523125648498535
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 209,
+          "density": 0.81640625,
+          "box": [
+            532,
+            132,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 657,
+          "density": 0.6416015625,
+          "box": [
+            85,
+            249,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 1906,
+          "density": 0.46533203125,
+          "box": [
+            691,
+            388,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "enterprise_training_03_catalogs_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "col_projection",
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.7830502008551551,
+        "pixel_mismatch": 0.1550159624524998,
+        "foreground_mismatch": 0.33829321236384435,
+        "edge_mismatch": 0.13240047923683795,
+        "edge_chamfer_px": 4.06011176109314
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            896,
+            1,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 1024,
+          "density": 1.0,
+          "box": [
+            671,
+            145,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 4096,
+          "density": 1.0,
+          "box": [
+            671,
+            145,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "enterprise_training_04_solutions_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.7883930466747592,
+        "pixel_mismatch": 0.09787687654960085,
+        "foreground_mismatch": 0.5142202778746969,
+        "edge_mismatch": 0.3286837556902554,
+        "edge_chamfer_px": 3.8237346410751343
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            164,
+            173,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 1014,
+          "density": 0.990234375,
+          "box": [
+            111,
+            424,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 3549,
+          "density": 0.866455078125,
+          "box": [
+            96,
+            394,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "enterprise_training_05_instructors_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.6127197464479982,
+        "pixel_mismatch": 0.19162009432198285,
+        "foreground_mismatch": 0.38264197518059667,
+        "edge_mismatch": 0.4261018190697107,
+        "edge_chamfer_px": 4.44158673286438
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            921,
+            15,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 1012,
+          "density": 0.98828125,
+          "box": [
+            880,
+            8,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 3163,
+          "density": 0.772216796875,
+          "box": [
+            826,
+            194,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "enterprise_training_06_process_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.7677674109071255,
+        "pixel_mismatch": 0.10090715223097113,
+        "foreground_mismatch": 0.44142489110232436,
+        "edge_mismatch": 0.5300303206244759,
+        "edge_chamfer_px": 11.234398365020752
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            921,
+            0,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 776,
+          "density": 0.7578125,
+          "box": [
+            167,
+            232,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2388,
+          "density": 0.5830078125,
+          "box": [
+            145,
+            223,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "enterprise_training_07_cta_form_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.8303169038549992,
+        "pixel_mismatch": 0.04360471187785877,
+        "foreground_mismatch": 0.2812186929106017,
+        "edge_mismatch": 0.8308500070952178,
+        "edge_chamfer_px": 20.95488977432251
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            921,
+            15,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 1012,
+          "density": 0.98828125,
+          "box": [
+            880,
+            8,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2075,
+          "density": 0.506591796875,
+          "box": [
+            863,
+            0,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "enterprise_training_08_faqs_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.7375816338333044,
+        "pixel_mismatch": 0.1306746216039349,
+        "foreground_mismatch": 0.511826323323463,
+        "edge_mismatch": 0.6214048947023679,
+        "edge_chamfer_px": 18.288880348205566
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            921,
+            70,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 1024,
+          "density": 1.0,
+          "box": [
+            83,
+            703,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2752,
+          "density": 0.671875,
+          "box": [
+            83,
+            682,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "enterprise_training_09_closing_cta_desk_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "col_projection",
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.8530542819472989,
+        "pixel_mismatch": 0.13955979974334193,
+        "foreground_mismatch": 0.204576859657679,
+        "edge_mismatch": 0.18146015603579352,
+        "edge_chamfer_px": 7.398153305053711
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            77,
+            0,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 1024,
+          "density": 1.0,
+          "box": [
+            77,
+            0,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 2930,
+          "density": 0.71533203125,
+          "box": [
+            579,
+            0,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "page_shop_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "col_projection",
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.8521981867959427,
+        "pixel_mismatch": 0.1305970611941224,
+        "foreground_mismatch": 0.14877361005902845,
+        "edge_mismatch": 0.1895581237253569,
+        "edge_chamfer_px": 15.007573008537292
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            369,
+            520,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 1024,
+          "density": 1.0,
+          "box": [
+            369,
+            520,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 4096,
+          "density": 1.0,
+          "box": [
+            369,
+            520,
+            64,
+            64
+          ]
+        }
+      }
+    },
+    "s03_picks_sbs.png": {
+      "status": "FAIL",
+      "failed_gates": [
+        "col_projection",
+        "dense_window_16",
+        "dense_window_32",
+        "dense_window_64",
+        "edge_chamfer",
+        "edge_mismatch",
+        "foreground_mismatch",
+        "global_ssim",
+        "local_2x2",
+        "local_4x4",
+        "local_8x8",
+        "pixel_mismatch",
+        "pyramid_0.25",
+        "pyramid_0.5",
+        "pyramid_1.0",
+        "row_projection"
+      ],
+      "global": {
+        "ssim": 0.5015312062128442,
+        "pixel_mismatch": 0.4514563285568556,
+        "foreground_mismatch": 0.8253972528952329,
+        "edge_mismatch": 0.6818527918781726,
+        "edge_chamfer_px": 19.917407989501953
+      },
+      "dense_windows": {
+        "16": {
+          "window": 16,
+          "max_diff_pixels": 256,
+          "density": 1.0,
+          "box": [
+            42,
+            115,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "window": 32,
+          "max_diff_pixels": 1024,
+          "density": 1.0,
+          "box": [
+            42,
+            115,
+            32,
+            32
+          ]
+        },
+        "64": {
+          "window": 64,
+          "max_diff_pixels": 4096,
+          "density": 1.0,
+          "box": [
+            42,
+            115,
+            64,
+            64
+          ]
+        }
+      }
+    }
+  }
+}

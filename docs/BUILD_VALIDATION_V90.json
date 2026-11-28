@@ -1,0 +1,58 @@
+{
+  "version": "9.0.0",
+  "status": "PASS",
+  "antigravity_manifest_fields": [
+    "$schema",
+    "name",
+    "description"
+  ],
+  "skills": [
+    "clone-orchestrator",
+    "flatsome-architect",
+    "flatsome-ux-builder",
+    "qa-case-updater",
+    "visual-qa-autofix"
+  ],
+  "rules": [
+    "clone-workflow.md",
+    "css-evidence-live-clone.md",
+    "flatsome-native-first.md",
+    "flatsome-zero-raw-div.md",
+    "measurement-first.md",
+    "qa-autofix.md"
+  ],
+  "python_syntax_all_pass": true,
+  "node_syntax": {
+    "audit_mobile_overflow_v90.mjs": true,
+    "measure_typography_v90.mjs": true,
+    "extract_css_evidence_v83.mjs": true
+  },
+  "flatsome_source": {
+    "version_basis": "3.20.9",
+    "runtime_shortcodes": 106,
+    "builder_shortcodes_public": 86,
+    "verified_facts": {
+      "blog_posts_posts_parameter_is_count": true,
+      "blog_posts_query_hardcodes_post_type_post": true,
+      "accordion_item_runtime_tag": true,
+      "gap_supports_height_sm": true,
+      "gap_supports_height_md": true,
+      "col_default_padding_bottom_30_rule_exists": true,
+      "nested_row_negative_15_rule_exists": true,
+      "row_after_clearfix_exists": true,
+      "col_inner_clearfix_rule_exists": false,
+      "row_full_width_rule_exists": true,
+      "container_row_default_max_width_1080": true,
+      "fl_icons_protected_with_important": true,
+      "page_blank_is_full_width_template": true,
+      "default_page_wraps_content_in_row_main_col_inner": true
+    }
+  },
+  "selftest": {
+    "good_expected_pass": true,
+    "bad_expected_fail": true,
+    "good_output": "{\n  \"status\": \"PASS\",\n  \"issues\": []\n}\n",
+    "bad_output": "{\n  \"status\": \"FAIL\",\n  \"issues\": [\n    {\n      \"severity\": \"ERROR\",\n      \"code\": \"RAW_DIV_IN_BUILDER_CONTENT\",\n      \"offset\": 9,\n      \"message\": \"Developer-authored raw <div> found. Prefer native Flatsome elements or document an exception.\"\n    },\n    {\n      \"severity\": \"ERROR\",\n      \"code\": \"INVALID_ACCORDION_ITEM_TAG\",\n      \"message\": \"Use [accordion-item], not [accordion_item], for verified Flatsome 3.20.9 runtime.\"\n    },\n    {\n      \"severity\": \"ERROR\",\n      \"code\": \"BLOG_POSTS_POSTS_IS_COUNT\",\n      \"value\": \"doctor\",\n      \"message\": \"In verified 3.20.9 runtime, blog_posts posts= is a count, not a CPT slug.\"\n    }\n  ]\n}\n"
+  },
+  "errors": []
+}

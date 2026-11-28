@@ -1,0 +1,36 @@
+{
+  "version": "9.0.0",
+  "profiles": {
+    "figma_strict": {
+      "section_dimensions_exact": true,
+      "global_ssim_min": 0.95,
+      "pixel_mismatch_max": 0.03,
+      "edge_mismatch_max": 0.055,
+      "font_family_exact": true,
+      "font_size_delta_px_max": 0.5,
+      "line_height_delta_px_max": 1.0,
+      "critical_wrap_exact": true,
+      "header_height_delta_px_max": 1.0,
+      "mobile_overflow_px_max": 1
+    },
+    "live_static_strict": {
+      "section_dimensions_exact": true,
+      "global_ssim_min": 0.95,
+      "pixel_mismatch_max": 0.04,
+      "edge_mismatch_max": 0.06,
+      "font_family_exact": true,
+      "font_size_delta_px_max": 0.5,
+      "line_height_delta_px_max": 1.0,
+      "critical_wrap_exact": true,
+      "header_height_delta_px_max": 1.0,
+      "mobile_overflow_px_max": 1
+    },
+    "live_dynamic": {
+      "policy": "declare volatile regions/states explicitly; do not weaken stable-region gates globally",
+      "stable_region_global_ssim_min": 0.95,
+      "stable_region_pixel_mismatch_max": 0.04,
+      "edge_mismatch_max": 0.06,
+      "mobile_overflow_px_max": 1
+    }
+  }
+}

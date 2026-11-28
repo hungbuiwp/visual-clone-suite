@@ -1,0 +1,28 @@
+{
+  "status": "FAIL",
+  "issues": [
+    {
+      "class": "ROOT_GEOMETRY",
+      "field": "height",
+      "reference": 50,
+      "actual": 65,
+      "severity": "hard"
+    },
+    {
+      "class": "ASSET_ORDER_IDENTITY",
+      "reference": [
+        "hero"
+      ],
+      "actual": [
+        "wrong"
+      ],
+      "severity": "hard"
+    },
+    {
+      "class": "REPEATED_COUNT",
+      "reference": 1,
+      "actual": 2,
+      "severity": "hard"
+    }
+  ]
+}

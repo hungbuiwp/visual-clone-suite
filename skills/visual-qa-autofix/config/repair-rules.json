@@ -1,0 +1,78 @@
+{
+  "missing_primitive": [
+    "inspect hidden DOM",
+    "inspect display/visibility/opacity",
+    "inspect markup",
+    "inspect asset/SVG",
+    "restore primitive",
+    "recapture crop",
+    "rerun section QA"
+  ],
+  "wrong_wrapper_architecture": [
+    "identify visual wrapper",
+    "remove incorrect background/border/radius/shadow/padding",
+    "rebuild markup if layout depends on wrapper",
+    "rerun geometry"
+  ],
+  "wrong_text_wrap": [
+    "verify font loaded",
+    "verify font family/variation/weight",
+    "verify container width/max-width",
+    "adjust font-size only after width/font",
+    "verify letter-spacing/line-height"
+  ],
+  "wrong_image_crop": [
+    "verify asset identity",
+    "verify frame ratio",
+    "fix object-fit/background-size",
+    "fix object-position/background-position",
+    "verify overflow"
+  ],
+  "wrong_list_orientation": [
+    "inspect parent display",
+    "fix flex/grid direction",
+    "fix columns",
+    "fix child width",
+    "fix wrapping/gap"
+  ],
+  "wrong_sidebar_architecture": [
+    "stop cosmetic patching",
+    "rebuild component architecture",
+    "restore inventory/order",
+    "then style"
+  ],
+  "wrong_faq_state": [
+    "fix state initialization",
+    "fix aria-expanded",
+    "fix answer visibility/max-height",
+    "fix chevron state"
+  ],
+  "wrong_form_structure": [
+    "restore field inventory",
+    "correct control types",
+    "correct field order/grouping",
+    "restore labels/required markers",
+    "then geometry"
+  ],
+  "wrong_product_inventory": [
+    "correct data source",
+    "correct product order",
+    "correct card template",
+    "restore badges/prices/actions",
+    "then style"
+  ],
+  "layout_shift": [
+    "inspect parent container",
+    "inspect padding/margin/gap",
+    "inspect grid/flex topology",
+    "inspect preceding section height",
+    "then child geometry"
+  ],
+  "missing_icon": [
+    "verify expected icon asset",
+    "restore SVG/icon node",
+    "fix size/stroke",
+    "fix position",
+    "recrop and compare"
+  ]
+}

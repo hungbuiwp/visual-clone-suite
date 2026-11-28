@@ -1,0 +1,26 @@
+{
+  "states": [
+    {
+      "name": "default",
+      "actions": []
+    },
+    {
+      "name": "faq-3-open",
+      "actions": [
+        {
+          "type": "click",
+          "selector": "#faq-3 button"
+        }
+      ]
+    },
+    {
+      "name": "mobile-menu-open",
+      "actions": [
+        {
+          "type": "click",
+          "selector": "button.menu-toggle"
+        }
+      ]
+    }
+  ]
+}

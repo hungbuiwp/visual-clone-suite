@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Route Matrix V10",
+  "type": "object",
+  "required": [
+    "routes"
+  ],
+  "properties": {
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "type"
+        ],
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "template": {
+            "type": "string"
+          },
+          "headerVariant": {
+            "type": "string"
+          },
+          "footerVariant": {
+            "type": "string"
+          },
+          "sharedBlocks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "criticalSections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

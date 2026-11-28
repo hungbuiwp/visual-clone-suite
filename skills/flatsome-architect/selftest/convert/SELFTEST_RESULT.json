@@ -1,0 +1,26 @@
+{
+  "all_passed": true,
+  "checks": {
+    "one_section_per_band": true,
+    "hero_is_banner_with_text_box": true,
+    "cta_links_become_buttons": true,
+    "button_group_is_stack": true,
+    "photo_cards_are_image_box": true,
+    "icon_cards_are_featured_box": true,
+    "2x2_grid_is_one_row": true,
+    "media_text_split_is_row_not_image_box": true,
+    "faq_is_accordion": true,
+    "social_is_follow": true,
+    "no_raw_div": true,
+    "generated_content_lints_clean": true,
+    "lint_catches_RAW_DIV": true,
+    "lint_catches_RAW_IMG": true,
+    "lint_catches_LINK_AS_BUTTON": true,
+    "lint_catches_NESTED_SECTION": true,
+    "lint_catches_ROW_NESTING_NAME": true,
+    "lint_catches_UX_HTML_WITHOUT_EXCEPTION": true,
+    "lint_catches_HAND_BUILT_CARDS": true,
+    "screenshot_blueprint_emits_clean": true,
+    "blueprint_mismatch_detected": true
+  }
+}

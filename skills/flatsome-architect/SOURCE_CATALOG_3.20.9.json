@@ -1,0 +1,903 @@
+{
+  "version": "3.20.9",
+  "builder_element_count": 86,
+  "builder_elements": [
+    {
+      "tag": "accordion-item",
+      "name": "Accordion Panel",
+      "category": "",
+      "file": "flatsome/inc/builder/shortcodes/accordion_item.php"
+    },
+    {
+      "tag": "accordion",
+      "name": "Accordion",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/accordion.php"
+    },
+    {
+      "tag": "block",
+      "name": "Block",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/block.php"
+    },
+    {
+      "tag": "blog_posts",
+      "name": "Blog posts",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/blog_posts.php"
+    },
+    {
+      "tag": "button",
+      "name": "Button",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/button.php"
+    },
+    {
+      "tag": "col_grid",
+      "name": "Grid Item",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/col_grid.php"
+    },
+    {
+      "tag": "col",
+      "name": "Column",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/col.php"
+    },
+    {
+      "tag": "contact-form-7",
+      "name": "Form (CF7)",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/contactform7.php"
+    },
+    {
+      "tag": "ux_product_gallery",
+      "name": "Product Gallery",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_title",
+      "name": "Product Title",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_rating",
+      "name": "Product Rating",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_price",
+      "name": "Product Price",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_excerpt",
+      "name": "Product Short Description",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_add_to_cart",
+      "name": "Product Add To Cart",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_meta",
+      "name": "Product Meta",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_upsell",
+      "name": "Product Up-sells",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_tabs",
+      "name": "Product Tabs",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_related",
+      "name": "Product Related",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_hook",
+      "name": "Product Hooks",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_breadcrumbs",
+      "name": "Product Breadcrumbs",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "ux_product_next_prev_nav",
+      "name": "Product Next/Prev",
+      "category": "Product Page",
+      "file": "flatsome/inc/builder/shortcodes/custom-product.php"
+    },
+    {
+      "tag": "divider",
+      "name": "Divider",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/divider.php"
+    },
+    {
+      "tag": "featured_box",
+      "name": "Icon Box",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/featured_box.php"
+    },
+    {
+      "tag": "follow",
+      "name": "Follow Icons",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/follow.php"
+    },
+    {
+      "tag": "gap",
+      "name": "Gap",
+      "category": "",
+      "file": "flatsome/inc/builder/shortcodes/gap.php"
+    },
+    {
+      "tag": "map",
+      "name": "Map",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/map.php"
+    },
+    {
+      "tag": "message_box",
+      "name": "Message Box",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/message_box.php"
+    },
+    {
+      "tag": "page_header",
+      "name": "Page Header",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/page_header.php"
+    },
+    {
+      "tag": "ux_the_title",
+      "name": "Page Title",
+      "category": "Meta",
+      "file": "flatsome/inc/builder/shortcodes/page_meta.php"
+    },
+    {
+      "tag": "ux_breadcrumbs",
+      "name": "Breadcrumbs",
+      "category": "Meta",
+      "file": "flatsome/inc/builder/shortcodes/page_meta.php"
+    },
+    {
+      "tag": "ux_subnav",
+      "name": "Sub Navs",
+      "category": "Meta",
+      "file": "flatsome/inc/builder/shortcodes/page_meta.php"
+    },
+    {
+      "tag": "ux_excerpt",
+      "name": "Excerpt",
+      "category": "Meta",
+      "file": "flatsome/inc/builder/shortcodes/page_meta.php"
+    },
+    {
+      "tag": "ux_price_table",
+      "name": "Price Table",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/price_table.php"
+    },
+    {
+      "tag": "bullet_item",
+      "name": "Bullet Item",
+      "category": "",
+      "file": "flatsome/inc/builder/shortcodes/price_table.php"
+    },
+    {
+      "tag": "row",
+      "name": "Row",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/row.php"
+    },
+    {
+      "tag": "scroll_to",
+      "name": "Scroll To",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/scroll_to.php"
+    },
+    {
+      "tag": "search",
+      "name": "Search Box",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/search.php"
+    },
+    {
+      "tag": "section",
+      "name": "Section",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/section.php"
+    },
+    {
+      "tag": "share",
+      "name": "Share Icons",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/share.php"
+    },
+    {
+      "tag": "tab",
+      "name": "Tab Panel",
+      "category": "",
+      "file": "flatsome/inc/builder/shortcodes/tab.php"
+    },
+    {
+      "tag": "tabgroup",
+      "name": "Tabs",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/tabgroup.php"
+    },
+    {
+      "tag": "team_member",
+      "name": "Team Member",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/team_member.php"
+    },
+    {
+      "tag": "testimonial",
+      "name": "Testimonial",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/testimonial.php"
+    },
+    {
+      "tag": "text_box",
+      "name": "Text Box",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/text_box.php"
+    },
+    {
+      "tag": "text",
+      "name": "Text",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/text.php"
+    },
+    {
+      "tag": "title",
+      "name": "Title",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/title.php"
+    },
+    {
+      "tag": "ux_hotspot",
+      "name": "Badge",
+      "category": "Elements",
+      "file": "flatsome/inc/builder/shortcodes/ux_badge.php"
+    },
+    {
+      "tag": "ux_banner_grid",
+      "name": "Grid",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/ux_banner_grid.php"
+    },
+    {
+      "tag": "ux_banner",
+      "name": "Banner",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_banner.php"
+    },
+    {
+      "tag": "ux_bestseller_products",
+      "name": "Bestseller products",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/ux_bestseller_products.php"
+    },
+    {
+      "tag": "ux_featured_products",
+      "name": "Featured Products",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/ux_bestseller_products.php"
+    },
+    {
+      "tag": "ux_countdown",
+      "name": "Countdown",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_countdown.php"
+    },
+    {
+      "tag": "ux_gallery",
+      "name": "Gallery",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_gallery.php"
+    },
+    {
+      "tag": "ux_gutenberg",
+      "name": "WP Content Blocks",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_gutenberg.php"
+    },
+    {
+      "tag": "ux_hotspot",
+      "name": "Hotspot",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_hotspot.php"
+    },
+    {
+      "tag": "ux_html",
+      "name": "HTML",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_html.php"
+    },
+    {
+      "tag": "ux_image_box",
+      "name": "Image Box",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_image_box.php"
+    },
+    {
+      "tag": "ux_image",
+      "name": "Image",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_image.php"
+    },
+    {
+      "tag": "ux_instagram_feed",
+      "name": "Instagram Feed",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_instagram_feed.php"
+    },
+    {
+      "tag": "logo",
+      "name": "Logo",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_logo.php"
+    },
+    {
+      "tag": "ux_lottie",
+      "name": "Lottie",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_lottie.php"
+    },
+    {
+      "tag": "ux_menu_link",
+      "name": "Menu link",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_menu_link.php"
+    },
+    {
+      "tag": "ux_menu_title",
+      "name": "Menu title",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_menu_title.php"
+    },
+    {
+      "tag": "ux_menu",
+      "name": "Menu",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_menu.php"
+    },
+    {
+      "tag": "ux_nav",
+      "name": "Navigation",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_nav.php"
+    },
+    {
+      "tag": "ux_pages",
+      "name": "Pages",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_pages.php"
+    },
+    {
+      "tag": "ux_payment_icons",
+      "name": "Payment Icons",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/ux_payment_icons.php"
+    },
+    {
+      "tag": "ux_portfolio",
+      "name": "Portfolio",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_portfolio.php"
+    },
+    {
+      "tag": "ux_product_categories",
+      "name": "Product Categories",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/ux_product_categories.php"
+    },
+    {
+      "tag": "ux_product_flip",
+      "name": "Flip Book",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/ux_product_flip.php"
+    },
+    {
+      "tag": "ux_products_list",
+      "name": "Products List",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/ux_products_list.php"
+    },
+    {
+      "tag": "ux_products",
+      "name": "Products",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/ux_products.php"
+    },
+    {
+      "tag": "ux_shortcode",
+      "name": "Shortcode",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_shortcode.php"
+    },
+    {
+      "tag": "ux_sidebar",
+      "name": "Widget Area",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/ux_sidebar.php"
+    },
+    {
+      "tag": "ux_slider",
+      "name": "Slider",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/ux_slider.php"
+    },
+    {
+      "tag": "ux_stack",
+      "name": "Stack",
+      "category": "Layout",
+      "file": "flatsome/inc/builder/shortcodes/ux_stack.php"
+    },
+    {
+      "tag": "ux_video",
+      "name": "Video",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/ux_video.php"
+    },
+    {
+      "tag": "video_button",
+      "name": "Video Button",
+      "category": "Content",
+      "file": "flatsome/inc/builder/shortcodes/video_button.php"
+    },
+    {
+      "tag": "woocommerce_cart",
+      "name": "WC Cart",
+      "category": "",
+      "file": "flatsome/inc/builder/shortcodes/woocommerce_cart.php"
+    },
+    {
+      "tag": "woocommerce_checkout",
+      "name": "WC Checkout",
+      "category": "",
+      "file": "flatsome/inc/builder/shortcodes/woocommerce_checkout.php"
+    },
+    {
+      "tag": "products",
+      "name": "Products - Custom",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/woocommerce_shortcodes.php"
+    },
+    {
+      "tag": "featured_products",
+      "name": "Products - Featured",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/woocommerce_shortcodes.php"
+    },
+    {
+      "tag": "recent_products",
+      "name": "Products - Recent",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/woocommerce_shortcodes.php"
+    },
+    {
+      "tag": "sale_products",
+      "name": "Products - On Sale",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/woocommerce_shortcodes.php"
+    },
+    {
+      "tag": "best_selling_products",
+      "name": "Products - Best Selling",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/woocommerce_shortcodes.php"
+    },
+    {
+      "tag": "top_rated_products",
+      "name": "Products - Top Rated",
+      "category": "Shop",
+      "file": "flatsome/inc/builder/shortcodes/woocommerce_shortcodes.php"
+    }
+  ],
+  "runtime_shortcode_count": 106,
+  "runtime_shortcodes": {
+    "block": [
+      "flatsome/inc/classes/class-flatsome-shortcode-image-extractor.php",
+      "flatsome/inc/post-types/post-type-ux-blocks.php"
+    ],
+    "featured_box": [
+      "flatsome/inc/classes/class-flatsome-shortcode-image-extractor.php",
+      "flatsome/inc/shortcodes/featured_box.php"
+    ],
+    "logo": [
+      "flatsome/inc/classes/class-flatsome-shortcode-image-extractor.php",
+      "flatsome/inc/shortcodes/ux_logo.php"
+    ],
+    "section": [
+      "flatsome/inc/classes/class-flatsome-shortcode-image-extractor.php",
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "team_member": [
+      "flatsome/inc/classes/class-flatsome-shortcode-image-extractor.php",
+      "flatsome/inc/shortcodes/team_members.php"
+    ],
+    "ux_banner": [
+      "flatsome/inc/classes/class-flatsome-shortcode-image-extractor.php",
+      "flatsome/inc/shortcodes/ux_banner.php"
+    ],
+    "ux_gallery": [
+      "flatsome/inc/classes/class-flatsome-shortcode-image-extractor.php",
+      "flatsome/inc/shortcodes/ux_gallery.php"
+    ],
+    "ux_image": [
+      "flatsome/inc/classes/class-flatsome-shortcode-image-extractor.php",
+      "flatsome/inc/shortcodes/ux_image.php"
+    ],
+    "ux_image_box": [
+      "flatsome/inc/classes/class-flatsome-shortcode-image-extractor.php",
+      "flatsome/inc/shortcodes/ux_image_box.php"
+    ],
+    "site_url": [
+      "flatsome/inc/functions/function-global.php"
+    ],
+    "site_url_secure": [
+      "flatsome/inc/functions/function-global.php"
+    ],
+    "ux_current_year": [
+      "flatsome/inc/functions/function-global.php"
+    ],
+    "accordion": [
+      "flatsome/inc/shortcodes/accordion.php"
+    ],
+    "accordion-item": [
+      "flatsome/inc/shortcodes/accordion.php"
+    ],
+    "blog_posts": [
+      "flatsome/inc/shortcodes/blog_posts.php"
+    ],
+    "button": [
+      "flatsome/inc/shortcodes/buttons.php"
+    ],
+    "facebook_login_button": [
+      "flatsome/inc/shortcodes/buttons.php"
+    ],
+    "phone": [
+      "flatsome/inc/shortcodes/buttons.php"
+    ],
+    "header_button": [
+      "flatsome/inc/shortcodes/buttons.php"
+    ],
+    "video_button": [
+      "flatsome/inc/shortcodes/buttons.php"
+    ],
+    "ux_product_gallery": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_title": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_rating": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_hook": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_price": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_excerpt": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_description": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_add_to_cart": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_meta": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_tabs": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_upsell": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_related": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_breadcrumbs": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "ux_product_next_prev_nav": [
+      "flatsome/inc/shortcodes/custom-product.php"
+    ],
+    "follow": [
+      "flatsome/inc/shortcodes/follow.php"
+    ],
+    "gap": [
+      "flatsome/inc/shortcodes/gap.php"
+    ],
+    "map": [
+      "flatsome/inc/shortcodes/google_maps.php"
+    ],
+    "lightbox": [
+      "flatsome/inc/shortcodes/lightbox.php"
+    ],
+    "message_box": [
+      "flatsome/inc/shortcodes/messages.php"
+    ],
+    "page_header": [
+      "flatsome/inc/shortcodes/page_header.php"
+    ],
+    "featured_items_slider": [
+      "flatsome/inc/shortcodes/portfolio.php"
+    ],
+    "featured_items_grid": [
+      "flatsome/inc/shortcodes/portfolio.php"
+    ],
+    "ux_portfolio": [
+      "flatsome/inc/shortcodes/portfolio.php"
+    ],
+    "ux_price_table": [
+      "flatsome/inc/shortcodes/price_table.php"
+    ],
+    "bullet_item": [
+      "flatsome/inc/shortcodes/price_table.php"
+    ],
+    "ux_product_categories": [
+      "flatsome/inc/shortcodes/product_categories.php"
+    ],
+    "ux_product_categories_grid": [
+      "flatsome/inc/shortcodes/product_categories.php"
+    ],
+    "ux_product_flip": [
+      "flatsome/inc/shortcodes/product_flip.php"
+    ],
+    "col": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "col_inner": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "col_inner_1": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "col_inner_2": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "row": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "row_inner": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "row_inner_1": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "row_inner_2": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "background": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "section_inner": [
+      "flatsome/inc/shortcodes/row.php"
+    ],
+    "scroll_to": [
+      "flatsome/inc/shortcodes/scroll_to.php"
+    ],
+    "search": [
+      "flatsome/inc/shortcodes/search.php"
+    ],
+    "share": [
+      "flatsome/inc/shortcodes/share.php"
+    ],
+    "tabgroup": [
+      "flatsome/inc/shortcodes/tabs.php"
+    ],
+    "tabgroup_vertical": [
+      "flatsome/inc/shortcodes/tabs.php"
+    ],
+    "tab": [
+      "flatsome/inc/shortcodes/tabs.php"
+    ],
+    "testimonial": [
+      "flatsome/inc/shortcodes/testimonials.php"
+    ],
+    "text_box": [
+      "flatsome/inc/shortcodes/text_box.php"
+    ],
+    "title": [
+      "flatsome/inc/shortcodes/titles_dividers.php"
+    ],
+    "divider": [
+      "flatsome/inc/shortcodes/titles_dividers.php"
+    ],
+    "ux_banner_grid": [
+      "flatsome/inc/shortcodes/ux_banner_grid.php"
+    ],
+    "col_grid": [
+      "flatsome/inc/shortcodes/ux_banner_grid.php"
+    ],
+    "ux_countdown": [
+      "flatsome/inc/shortcodes/ux_countdown/ux-countdown.php"
+    ],
+    "ux_hotspot": [
+      "flatsome/inc/shortcodes/ux_hotspot.php"
+    ],
+    "ux_html": [
+      "flatsome/inc/shortcodes/ux_html.php"
+    ],
+    "ux_instagram_feed": [
+      "flatsome/inc/shortcodes/ux_instagram_feed.php"
+    ],
+    "ux_lottie": [
+      "flatsome/inc/shortcodes/ux_lottie.php"
+    ],
+    "ux_menu_link": [
+      "flatsome/inc/shortcodes/ux_menu_link.php"
+    ],
+    "ux_menu_title": [
+      "flatsome/inc/shortcodes/ux_menu_title.php"
+    ],
+    "ux_menu": [
+      "flatsome/inc/shortcodes/ux_menu.php"
+    ],
+    "ux_nav": [
+      "flatsome/inc/shortcodes/ux_nav.php"
+    ],
+    "ux_pages": [
+      "flatsome/inc/shortcodes/ux_pages.php"
+    ],
+    "ux_payment_icons": [
+      "flatsome/inc/shortcodes/ux_payment_icons.php"
+    ],
+    "ux_products_list": [
+      "flatsome/inc/shortcodes/ux_products_list.php"
+    ],
+    "ux_bestseller_products": [
+      "flatsome/inc/shortcodes/ux_products.php"
+    ],
+    "ux_featured_products": [
+      "flatsome/inc/shortcodes/ux_products.php"
+    ],
+    "ux_sale_products": [
+      "flatsome/inc/shortcodes/ux_products.php"
+    ],
+    "ux_latest_products": [
+      "flatsome/inc/shortcodes/ux_products.php"
+    ],
+    "ux_custom_products": [
+      "flatsome/inc/shortcodes/ux_products.php"
+    ],
+    "product_lookbook": [
+      "flatsome/inc/shortcodes/ux_products.php"
+    ],
+    "products_pinterest_style": [
+      "flatsome/inc/shortcodes/ux_products.php"
+    ],
+    "ux_products": [
+      "flatsome/inc/shortcodes/ux_products.php"
+    ],
+    "ux_sidebar": [
+      "flatsome/inc/shortcodes/ux_sidebar.php"
+    ],
+    "ux_slider": [
+      "flatsome/inc/shortcodes/ux_slider.php"
+    ],
+    "ux_stack": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_stack_inner": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_stack_inner_1": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_stack_inner_2": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_stack_inner_4": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_stack_inner_5": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_stack_inner_6": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_stack_inner_7": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_stack_inner_8": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_stack_inner_9": [
+      "flatsome/inc/shortcodes/ux_stack.php"
+    ],
+    "ux_text": [
+      "flatsome/inc/shortcodes/ux_text.php"
+    ],
+    "uxtrans": [
+      "flatsome/inc/shortcodes/ux_translation.php"
+    ],
+    "uxlang": [
+      "flatsome/inc/shortcodes/ux_translation.php"
+    ],
+    "ux_video": [
+      "flatsome/inc/shortcodes/ux_video.php"
+    ]
+  },
+  "page_templates": [
+    "flatsome/page-blank-featured.php",
+    "flatsome/page-blank-landingpage.php",
+    "flatsome/page-blank-sub-nav-vertical.php",
+    "flatsome/page-blank-title-center.php",
+    "flatsome/page-blank.php",
+    "flatsome/page-cart.php",
+    "flatsome/page-checkout.php",
+    "flatsome/page-featured-items-3col.php",
+    "flatsome/page-featured-items-4col.php",
+    "flatsome/page-header-on-scroll.php",
+    "flatsome/page-left-sidebar.php",
+    "flatsome/page-my-account.php",
+    "flatsome/page-right-sidebar.php",
+    "flatsome/page-single-page-nav-transparent-light.php",
+    "flatsome/page-single-page-nav-transparent.php",
+    "flatsome/page-single-page-nav.php",
+    "flatsome/page-transparent-header-light.php",
+    "flatsome/page-transparent-header.php"
+  ],
+  "header_parts": [
+    "flatsome/template-parts/header/header-bottom.php",
+    "flatsome/template-parts/header/header-main.php",
+    "flatsome/template-parts/header/header-top.php",
+    "flatsome/template-parts/header/header-wrapper.php",
+    "flatsome/template-parts/header/page-loader.php",
+    "flatsome/template-parts/header/partials/element-account-mobile.php",
+    "flatsome/template-parts/header/partials/element-account-sidebar.php",
+    "flatsome/template-parts/header/partials/element-account.php",
+    "flatsome/template-parts/header/partials/element-button-1.php",
+    "flatsome/template-parts/header/partials/element-button-2.php",
+    "flatsome/template-parts/header/partials/element-cart-mobile.php",
+    "flatsome/template-parts/header/partials/element-cart-replace.php",
+    "flatsome/template-parts/header/partials/element-cart-sidebar.php",
+    "flatsome/template-parts/header/partials/element-cart.php",
+    "flatsome/template-parts/header/partials/element-checkout.php",
+    "flatsome/template-parts/header/partials/element-contact-mobile.php",
+    "flatsome/template-parts/header/partials/element-contact.php",
+    "flatsome/template-parts/header/partials/element-languages-sidebar.php",
+    "flatsome/template-parts/header/partials/element-languages.php",
+    "flatsome/template-parts/header/partials/element-logo.php",
+    "flatsome/template-parts/header/partials/element-menu-icon.php",
+    "flatsome/template-parts/header/partials/element-nav-vertical.php",
+    "flatsome/template-parts/header/partials/element-newsletter-sidebar.php",
+    "flatsome/template-parts/header/partials/element-newsletter.php",
+    "flatsome/template-parts/header/partials/element-search-form.php",
+    "flatsome/template-parts/header/partials/element-search.php",
+    "flatsome/template-parts/header/partials/element-social.php",
+    "flatsome/template-parts/header/partials/element-wishlist-mobile.php",
+    "flatsome/template-parts/header/partials/element-wishlist.php"
+  ]
+}

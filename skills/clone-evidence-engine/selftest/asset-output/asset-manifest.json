@@ -1,0 +1,21 @@
+{
+  "count": 2,
+  "assets": [
+    {
+      "id": "asset-001",
+      "file": "01.png",
+      "width": 80,
+      "height": 60,
+      "sha256": "f6d5042e853595414fb59dc697c63303252c0a813535c30faa8f1e47aa7419d3",
+      "bytes": 150
+    },
+    {
+      "id": "asset-002",
+      "file": "02.png",
+      "width": 60,
+      "height": 80,
+      "sha256": "faa480cc77911a95a4206adc2057810eb12468337e6b120f748caeb7d8e54449",
+      "bytes": 163
+    }
+  ]
+}
